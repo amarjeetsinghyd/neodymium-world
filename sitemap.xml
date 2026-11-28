@@ -188,6 +188,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/coast-guard-embraces-pentagon-s-maven-ai-in-new-force-design-901737.html</loc>
+        <lastmod>Wed, 25 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>Coast Guard Embraces Pentagon&#39;s Maven AI in New Force Design</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Wed, 25 Nov 2026 15:55:50 +0000</news:publication_date>
+            <news:title>Coast Guard Embraces Pentagon&#39;s Maven AI in New Force Design</news:title>
+            
+            <news:keywords>US Coast Guard, Maven Smart System, Force Design, Palantir, Defense Modernization, Coastal Sentinel</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/asymmetric-arsenals-dual-use-ai-breaches-and-silicon-evasion-strain-western-edge-615103.html</loc>
         <lastmod>Wed, 25 No</lastmod>
         <changefreq>never</changefreq>
@@ -255,6 +279,30 @@
             <news:title>The Navy’s Foreign Shipyard Paradox and the Battle for Industrial Base Reform</news:title>
             
             <news:keywords>US Navy, Shipbuilding Crisis, Defense Spending Bill, Philly Shipyard, Hanwha, FFG-62 Frigate</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/pentagon-s-ai-hub-faces-scrutiny-after-sudden-rebrand-901753.html</loc>
+        <lastmod>Tue, 24 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>Pentagon&#39;s AI Hub Faces Scrutiny After Sudden Rebrand</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 24 Nov 2026 22:31:15 +0000</news:publication_date>
+            <news:title>Pentagon&#39;s AI Hub Faces Scrutiny After Sudden Rebrand</news:title>
+            
+            <news:keywords>Super Intelligence Office, Maven Smart System, Pentagon AI, Defense Modernization, Palantir Technologies</news:keywords>
             
         </news:news>
     </url>
