@@ -164,6 +164,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/paris-rushes-counter-drone-pact-to-close-urgent-air-defense-gaps-988110.html</loc>
+        <lastmod>Fri, 27 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/11/GettyImages-2281120838.jpg</image:loc>
+            <image:title>Paris Rushes Counter-Drone Pact to Close Urgent Air Defense Gaps</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 27 Nov 2026 11:12:42 +0000</news:publication_date>
+            <news:title>Paris Rushes Counter-Drone Pact to Close Urgent Air Defense Gaps</news:title>
+            
+            <news:keywords>Counter-UAS, French Armed Forces, DGA Procurement, Gicat Defense Pact, European Defense Modernization</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/backblaze-policy-update-triggers-digital-sovereignty-anxiety-869943.html</loc>
         <lastmod>Wed, 25 No</lastmod>
         <changefreq>never</changefreq>
@@ -423,6 +447,30 @@
             <news:title>Autonomous AI Agents Exploit Zero-Day Without Human Help</news:title>
             
             <news:keywords>Autonomous Cyber Attacks, Zero-Day Exploits, Cairn Framework, AI Penetration Testing, Threat Intelligence</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/black-sea-tactics-migrate-to-the-mediterranean-988126.html</loc>
+        <lastmod>Mon, 23 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/11/Ukrainian-Drone-Strikes.jpg</image:loc>
+            <image:title>Black Sea Tactics Migrate to the Mediterranean</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 23 Nov 2026 15:07:10 +0000</news:publication_date>
+            <news:title>Black Sea Tactics Migrate to the Mediterranean</news:title>
+            
+            <news:keywords>Naval Drones, Asymmetric Warfare, Russian Navy, Libya Operations, Black Sea Fleet</news:keywords>
             
         </news:news>
     </url>
