@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-11-28</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-11-28</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -111,6 +111,54 @@
             <news:title>Inside India&#39;s Chandrayaan-5 Lunar Rover Hardware Reveal</news:title>
             
             <news:keywords>Chandrayaan-5, ISRO, Lunar Rover, Space Technology, Atmanirbhar Bharat</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/us-air-force-cloud-one-breach-exposes-core-logistics-and-command-data-957181.html</loc>
+        <lastmod>Fri, 27 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/08/US_Iran_26034637113421.jpg.jpg</image:loc>
+            <image:title>US Air Force Cloud One Breach Exposes Core Logistics and Command Data</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 27 Nov 2026 14:23:36 +0000</news:publication_date>
+            <news:title>US Air Force Cloud One Breach Exposes Core Logistics and Command Data</news:title>
+            
+            <news:keywords>Cloud One, US Air Force Cyber Attack, Cyber Command, Defense Cloud Security, Military IT Infrastructure</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/the-golden-hour-at-mach-speed-battlefield-drones-transform-triage-957197.html</loc>
+        <lastmod>Fri, 27 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/11/DNW-846-FULL-SHOW-THUMB-1.png</image:loc>
+            <image:title>The Golden Hour at Mach Speed: Battlefield Drones Transform Triage</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 27 Nov 2026 14:00:00 +0000</news:publication_date>
+            <news:title>The Golden Hour at Mach Speed: Battlefield Drones Transform Triage</news:title>
+            
+            <news:keywords>Battlefield Drones, Combat Casualty Care, DARPA Robotics, Medevac Innovation, AI Triage Systems</news:keywords>
             
         </news:news>
     </url>
@@ -9117,7 +9165,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-11-28</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
