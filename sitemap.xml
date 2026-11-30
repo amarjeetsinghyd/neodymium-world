@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -471,6 +471,54 @@
             <news:title>Black Sea Tactics Migrate to the Mediterranean</news:title>
             
             <news:keywords>Naval Drones, Asymmetric Warfare, Russian Navy, Libya Operations, Black Sea Fleet</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/hung-cao-faces-the-senate-as-pentagon-audit-collapse-exposes-waste-050696.html</loc>
+        <lastmod>Mon, 23 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/11/DNW-847-A-BLOCK-THUMBB.jpg</image:loc>
+            <image:title>Hung Cao Faces the Senate as Pentagon Audit Collapse Exposes Waste</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 23 Nov 2026 14:14:00 +0000</news:publication_date>
+            <news:title>Hung Cao Faces the Senate as Pentagon Audit Collapse Exposes Waste</news:title>
+            
+            <news:keywords>Hung Cao, Pentagon Audit, US Navy Modernization, Defense Procurement, Capitol Hill Hearings</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/darpa-s-triage-challenge-pushes-autonomous-drones-into-mass-casualty-zones-050710.html</loc>
+        <lastmod>Mon, 23 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/11/DNW-847-B-BLOCK.jpg</image:loc>
+            <image:title>DARPA&#39;s Triage Challenge Pushes Autonomous Drones into Mass Casualty Zones</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 23 Nov 2026 14:13:00 +0000</news:publication_date>
+            <news:title>DARPA&#39;s Triage Challenge Pushes Autonomous Drones into Mass Casualty Zones</news:title>
+            
+            <news:keywords>DARPA, Autonomous Drones, Combat Medical Rescue, Triage Challenge, Military Robotics</news:keywords>
             
         </news:news>
     </url>
@@ -9213,7 +9261,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-11-29</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
