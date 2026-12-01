@@ -22,5 +22,79 @@
     <!-- Self-referencing atom:link is required by RSS validators -->
     <atom:link href="https://neodymium.world/rss.xml" rel="self" type="application/rss+xml" />
     
+    <item>
+      <title>The Siloed Threat: Military Training Fails the Cognitive Test</title>
+      <link>https://neodymium.world/articles/the-siloed-threat-military-training-fails-the-cognitive-test-163512.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-siloed-threat-military-training-fails-the-cognitive-test-163512.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:44:37 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Puddles of excellence or operational liabilities? Defense leaders warn that isolated simulation data across US military branches is overwhelming warfighters with cognitive overload.
+        
+        [SPLIT]
+        ⚡ Data is trapped in service-specific puddles of excellence, lacking the cross-branch interoperability required for modern multi-domain operations.
+        [SPLIT]
+        ⚡ Disorganized simulation data directly induces massive cognitive overload on operators in real-time, undercutting combat lethality.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-siloed-threat-military-training-fails-the-cognitive-test-163512.html
+      ]]></description>
+      
+      <category>Military Training</category>
+      
+      <category>Data Interoperability</category>
+      
+      <category>Cognitive Burden</category>
+      
+      <category>Joint Force Simulation</category>
+      
+      <category>Pentagon Acquisitions</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/10127350-scaled-e1796157951839-1024x575.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/10127350-scaled-e1796157951839-1024x575.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/10127350-scaled-e1796157951839-1024x575.jpg" />
+      
+    </item>
+    
+    <item>
+      <title>Sikorsky Secures $1.8B Coast Guard MH-60R Contract</title>
+      <link>https://neodymium.world/articles/sikorsky-secures-1-8b-coast-guard-mh-60r-contract-163527.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/sikorsky-secures-1-8b-coast-guard-mh-60r-contract-163527.html</guid>
+      <pubDate>Tue, 01 Dec 2026 20:06:27 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Lockheed Martin&#39;s Sikorsky just secured a $1.8B contract to build 25 modified MH-60R helicopters for the U.S. Coast Guard, fast-tracking fleet modernization by leveraging active Navy production lines.
+        
+        [SPLIT]
+        ⚡ Funding is secured via supplemental appropriations passed in July 2025 under President Trump&#39;s major legislative package.
+        [SPLIT]
+        ⚡ The acquisition capitalizes on the U.S. Navy&#39;s active Seahawk production line, significantly accelerating fleet insertion timelines.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/sikorsky-secures-1-8b-coast-guard-mh-60r-contract-163527.html
+      ]]></description>
+      
+      <category>Sikorsky</category>
+      
+      <category>MH-60R</category>
+      
+      <category>US Coast Guard</category>
+      
+      <category>NAVAIR</category>
+      
+      <category>Helicopter Modernization</category>
+      
+      <category>Defense Procurement</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MH-60R-CG_Cvr_FINAL3-scaled-e1796147755798-1024x577.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MH-60R-CG_Cvr_FINAL3-scaled-e1796147755798-1024x577.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MH-60R-CG_Cvr_FINAL3-scaled-e1796147755798-1024x577.jpg" />
+      
+    </item>
+    
   </channel>
 </rss>
