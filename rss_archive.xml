@@ -23,6 +23,80 @@
     <atom:link href="https://neodymium.world/rss_archive.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Marines Graduate from Software Pilot to Digital Force</title>
+      <link>https://neodymium.world/articles/marines-graduate-from-software-pilot-to-digital-force-268644.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/marines-graduate-from-software-pilot-to-digital-force-268644.html</guid>
+      <pubDate>Tue, 01 Dec 2026 22:10:20 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        The US Marine Corps is officially ending its software factory experiment—not by shutting it down, but by making it a permanent tactical force. Meet the new Digital Operations Group and MOS 0673.
+        
+        [SPLIT]
+        ⚡ The service is establishing a dedicated primary Military Occupational Specialty (MOS 0673) for enlisted personnel to build and sustain software, data, and AI at the tactical edge.
+        [SPLIT]
+        ⚡ The structural shift directly challenges legacy, contractor-dependent procurement models by empowering uniformed Marines who understand frontline friction to write their own applications.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/marines-graduate-from-software-pilot-to-digital-force-268644.html
+      ]]></description>
+      
+      <category>Marine Corps Software Factory</category>
+      
+      <category>Digital Operations Group</category>
+      
+      <category>Force Design</category>
+      
+      <category>Military Software Development</category>
+      
+      <category>MOS 0673</category>
+      
+      
+      <enclosure url="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" length="0" type="image/jpeg" />
+      <media:content url="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" />
+      
+    </item>
+    
+    <item>
+      <title>Sikorsky Secures $1.8B Deal to Modernize Coast Guard Rotorcraft Fleet</title>
+      <link>https://neodymium.world/articles/sikorsky-secures-1-8b-deal-to-modernize-coast-guard-rotorcraft-fleet-268659.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/sikorsky-secures-1-8b-deal-to-modernize-coast-guard-rotorcraft-fleet-268659.html</guid>
+      <pubDate>Tue, 01 Dec 2026 22:01:50 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        The U.S. Coast Guard is getting a major multi-mission upgrade. Sikorsky just locked down a $1.8 billion contract for 25 advanced MH-60R/CG helicopters featuring next-gen avionics and a 600-mile range. Here is what this means for joint interoperability and maritime defense.
+        
+        [SPLIT]
+        ⚡ The platform achieves over 90 percent component and maintenance commonality with existing H-60 fleets operated by the U.S. Army, Navy, and Coast Guard.
+        [SPLIT]
+        ⚡ Engineered with a 600-mile operational range, the variant integrates digital avionics derived from the Army&#39;s MV-75 and the Air Force&#39;s HH-60W.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/sikorsky-secures-1-8b-deal-to-modernize-coast-guard-rotorcraft-fleet-268659.html
+      ]]></description>
+      
+      <category>Sikorsky</category>
+      
+      <category>MH-60R/CG</category>
+      
+      <category>U.S. Coast Guard</category>
+      
+      <category>Lockheed Martin</category>
+      
+      <category>Defense Procurement</category>
+      
+      <category>Naval Air Systems Command</category>
+      
+      
+      <enclosure url="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" length="0" type="image/jpeg" />
+      <media:content url="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" />
+      
+    </item>
+    
+    <item>
       <title>The Siloed Threat: Military Training Fails the Cognitive Test</title>
       <link>https://neodymium.world/articles/the-siloed-threat-military-training-fails-the-cognitive-test-163512.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/the-siloed-threat-military-training-fails-the-cognitive-test-163512.html</guid>
@@ -857,78 +931,6 @@
       <enclosure url="https://cdn.defenseone.com/media/img/cd/2026/11/20/9736344/thumb.jpg" length="0" type="image/jpeg" />
       <media:content url="https://cdn.defenseone.com/media/img/cd/2026/11/20/9736344/thumb.jpg" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://cdn.defenseone.com/media/img/cd/2026/11/20/9736344/thumb.jpg" />
-      
-    </item>
-    
-    <item>
-      <title>When Uniforms Clash: The Jorhat Traffic Incident and Civil-Military Friction</title>
-      <link>https://neodymium.world/articles/when-uniforms-clash-the-jorhat-traffic-incident-and-civil-military-friction-210916.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/when-uniforms-clash-the-jorhat-traffic-incident-and-civil-military-friction-210916.html</guid>
-      <pubDate>Fri, 20 Nov 2026 16:37:00 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        A routine traffic stop in Assam&#39;s Jorhat district escalated into a civil-military flashpoint after an MVI issued a challan to an Army driver, exposing underlying jurisdictional friction.
-        
-        [SPLIT]
-        ⚡ District Transport Officer Dhananjay Saikia clarified that the fine was strictly for a seatbelt violation, debunking social media rumors regarding license invalidity.
-        [SPLIT]
-        ⚡ The incident underscores distinct legal frameworks governing civilian and military driving credentials, where military licenses do not automatically extend to non-tactical private vehicles.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/when-uniforms-clash-the-jorhat-traffic-incident-and-civil-military-friction-210916.html
-      ]]></description>
-      
-      <category>Jorhat MVI</category>
-      
-      <category>Civil-Military Relations</category>
-      
-      <category>Assam District Administration</category>
-      
-      <category>Army Driver Licence</category>
-      
-      <category>Atmanirbhar Bharat</category>
-      
-      
-      <enclosure url="https://idrw.org/wp-content/uploads/2026/11/images-39.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://idrw.org/wp-content/uploads/2026/11/images-39.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://idrw.org/wp-content/uploads/2026/11/images-39.jpg" />
-      
-    </item>
-    
-    <item>
-      <title>The Digital Pacifier: Hidden Costs of Early Smartphone Exposure</title>
-      <link>https://neodymium.world/articles/the-digital-pacifier-hidden-costs-of-early-smartphone-exposure-178071.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/the-digital-pacifier-hidden-costs-of-early-smartphone-exposure-178071.html</guid>
-      <pubDate>Fri, 20 Nov 2026 16:31:19 +0530</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        When toddlers swipe screens before holding a pencil, what are the hidden developmental costs? A deep dive into AIIMS Delhi&#39;s alarming screen time data.
-        
-        [SPLIT]
-        ⚡ Smartphones are widely deployed as digital pacifiers to manage tantrums and routine household chores.
-        [SPLIT]
-        ⚡ Early exposure to fast-paced digital interfaces correlates with attention regulation issues and delayed speech.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/the-digital-pacifier-hidden-costs-of-early-smartphone-exposure-178071.html
-      ]]></description>
-      
-      <category>Child Development</category>
-      
-      <category>Screen Time</category>
-      
-      <category>AIIMS Delhi</category>
-      
-      <category>Digital Pacifier</category>
-      
-      <category>Public Health</category>
-      
-      
-      <enclosure url="https://th-i.thgim.com/public/incoming/yumh59/article71723663.ece/alternates/LANDSCAPE_1200/10510_21-3-2019_18-26-55_4_USINGMOBILE_09.JPG" length="0" type="image/jpeg" />
-      <media:content url="https://th-i.thgim.com/public/incoming/yumh59/article71723663.ece/alternates/LANDSCAPE_1200/10510_21-3-2019_18-26-55_4_USINGMOBILE_09.JPG" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://th-i.thgim.com/public/incoming/yumh59/article71723663.ece/alternates/LANDSCAPE_1200/10510_21-3-2019_18-26-55_4_USINGMOBILE_09.JPG" />
       
     </item>
     
