@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-03</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-03</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -159,6 +159,54 @@
             <news:title>Sikorsky Secures $1.8B Coast Guard MH-60R Contract</news:title>
             
             <news:keywords>Sikorsky, MH-60R, US Coast Guard, NAVAIR, Helicopter Modernization, Defense Procurement</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/cellgemma-and-the-ai-breakthrough-in-oncology-research-360419.html</loc>
+        <lastmod>Tue, 01 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>CellGemma and the AI Breakthrough in Oncology Research</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 01 Dec 2026 17:01:46 +0000</news:publication_date>
+            <news:title>CellGemma and the AI Breakthrough in Oncology Research</news:title>
+            
+            <news:keywords>CellGemma, Google DeepMind, Cancer Research, CAR T Immunotherapy, AI Foundation Model, Oncology Tech</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/google-antigravity-unveils-agentic-scientific-curation-suite-360434.html</loc>
+        <lastmod>Tue, 01 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo</image:loc>
+            <image:title>Google Antigravity Unveils Agentic Scientific Curation Suite</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 01 Dec 2026 16:58:29 +0000</news:publication_date>
+            <news:title>Google Antigravity Unveils Agentic Scientific Curation Suite</news:title>
+            
+            <news:keywords>Google Antigravity, Agentic AI, Scientific Literature, Dataset Curation, Machine Learning Models</news:keywords>
             
         </news:news>
     </url>
@@ -9357,7 +9405,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-03</lastmod>
+        <lastmod>2026-12-04</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
