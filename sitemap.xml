@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-05</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-05</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -9332,6 +9332,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/california-integrates-openai-enterprise-across-state-and-local-agencies-475597.html</loc>
+        <lastmod>Fri, 04 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>California Integrates OpenAI Enterprise Across State and Local Agencies</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 04 Dec 2026 16:00:00 GMT</news:publication_date>
+            <news:title>California Integrates OpenAI Enterprise Across State and Local Agencies</news:title>
+            
+            <news:keywords>OpenAI, California State Government, GovTech, ChatGPT Enterprise, Public Sector AI</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/cognitive-edge-ai-s-imperative-for-nato-s-next-gen-deterrence-837420.html</loc>
         <lastmod>Thu, 17 Se</lastmod>
         <changefreq>never</changefreq>
@@ -9453,7 +9477,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-05</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
@@ -9783,6 +9807,30 @@
             <news:title>Pollo AI Turns Creative Ideas into Campaigns with OpenAI</news:title>
             
             <news:keywords>Generative AI, Information Warfare, OpenAI, Cognitive Domain, NATO Deterrence, Strategic Communication</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/quantifying-frontier-ai-misalignment-under-operational-stress-475628.html</loc>
+        <lastmod>Thu, 03 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>Quantifying Frontier AI Misalignment Under Operational Stress</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 03 Dec 2026 12:00:00 GMT</news:publication_date>
+            <news:title>Quantifying Frontier AI Misalignment Under Operational Stress</news:title>
+            
+            <news:keywords>AI Alignment, Model Evaluation, Adversarial Auditing, Frontier Models, Safety Protocols</news:keywords>
             
         </news:news>
     </url>
