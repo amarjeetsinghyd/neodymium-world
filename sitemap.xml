@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -68,6 +68,30 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/apple-s-agentic-dilemma-dual-use-lessons-in-autonomous-orchestration-654876.html</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100</image:loc>
+            <image:title>Apple’s Agentic Dilemma: Dual-Use Lessons in Autonomous Orchestration</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-06T14:11:59-05:00</news:publication_date>
+            <news:title>Apple’s Agentic Dilemma: Dual-Use Lessons in Autonomous Orchestration</news:title>
+            
+            <news:keywords>Agentic AI, Apple AI Strategy, Autonomous Systems, Siri Architecture, Dual-Use Technology, Edge Orchestration</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/mi6-chief-sounds-ai-alarm-at-doha-forum-as-hybrid-wars-escalate-593139.html</loc>
         <lastmod>Sun, 06 De</lastmod>
         <changefreq>never</changefreq>
@@ -87,6 +111,30 @@
             <news:title>MI6 Chief Sounds AI Alarm at Doha Forum as Hybrid Wars Escalate</news:title>
             
             <news:keywords>MI6, Artificial Intelligence, Geopolitics, Russian Hybrid Warfare, Doha Forum, Cyber Disruption</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/algorithmic-containment-youtube-severs-ai-music-from-royalty-pools-654912.html</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100</image:loc>
+            <image:title>Algorithmic Containment: YouTube Severs AI Music from Royalty Pools</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>2026-12-06T11:21:15-05:00</news:publication_date>
+            <news:title>Algorithmic Containment: YouTube Severs AI Music from Royalty Pools</news:title>
+            
+            <news:keywords>AI Governance, Synthetic Media, Biometric Verification, YouTube AI, Universal Music Group, Digital Rights Management</news:keywords>
             
         </news:news>
     </url>
@@ -9621,7 +9669,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-06</lastmod>
+        <lastmod>2026-12-07</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
