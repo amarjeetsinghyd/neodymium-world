@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -66,6 +66,54 @@
         <priority>0.4</priority>
     </url>
     <!-- Article pages with Google News sitemap extension -->
+    
+    <url>
+        <loc>https://neodymium.world/articles/unlocking-soviet-blueprints-hal-korwa-s-push-to-indigenize-russian-avionics-742968.html</loc>
+        <lastmod>Tue, 08 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://idrw.org/wp-content/uploads/2026/11/images-68.jpg</image:loc>
+            <image:title>Unlocking Soviet Blueprints: HAL Korwa’s Push to Indigenize Russian Avionics</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 08 Dec 2026 14:55:00 +0000</news:publication_date>
+            <news:title>Unlocking Soviet Blueprints: HAL Korwa’s Push to Indigenize Russian Avionics</news:title>
+            
+            <news:keywords>HAL Korwa, Indian Air Force, Atmanirbhar Bharat, Avionics Indigenization, Su-30MKI MRO, Defense Supply Chain</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/sovereign-spectrum-uk-firm-proposes-deep-ew-technology-transfer-for-india-s-amca-743041.html</loc>
+        <lastmod>Tue, 08 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://idrw.org/wp-content/uploads/2026/12/images-2026-12-08T133318.541.jpg</image:loc>
+            <image:title>Sovereign Spectrum: UK Firm Proposes Deep EW Technology Transfer for India’s AMCA</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 08 Dec 2026 14:32:00 +0000</news:publication_date>
+            <news:title>Sovereign Spectrum: UK Firm Proposes Deep EW Technology Transfer for India’s AMCA</news:title>
+            
+            <news:keywords>AMCA, DRDO, Electronic Warfare, Atmanirbhar Bharat, LAC Deterrence, India Defense</news:keywords>
+            
+        </news:news>
+    </url>
     
     <url>
         <loc>https://neodymium.world/articles/apple-s-agentic-dilemma-dual-use-lessons-in-autonomous-orchestration-654876.html</loc>
@@ -9669,7 +9717,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
