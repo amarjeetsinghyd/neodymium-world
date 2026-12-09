@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-08</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-08</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -68,6 +68,30 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/global-arsenal-realignment-arctic-frontiers-and-layered-defense-838095.html</loc>
+        <lastmod>Tue, 08 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-849-FULL-SHOW-THUMB.png</image:loc>
+            <image:title>Global Arsenal Realignment: Arctic Frontiers and Layered Defense</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 08 Dec 2026 21:50:00 +0000</news:publication_date>
+            <news:title>Global Arsenal Realignment: Arctic Frontiers and Layered Defense</news:title>
+            
+            <news:keywords>Defense Modernization, Layered Drone Defense, Arctic Security, Aerospace Systems, Military Strategy</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/unlocking-soviet-blueprints-hal-korwa-s-push-to-indigenize-russian-avionics-742968.html</loc>
         <lastmod>Tue, 08 De</lastmod>
         <changefreq>never</changefreq>
@@ -111,6 +135,30 @@
             <news:title>Sovereign Spectrum: UK Firm Proposes Deep EW Technology Transfer for India’s AMCA</news:title>
             
             <news:keywords>AMCA, DRDO, Electronic Warfare, Atmanirbhar Bharat, LAC Deterrence, India Defense</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/frost-and-fire-nato-tests-high-north-armor-as-israel-debuts-next-gen-interceptor-838156.html</loc>
+        <lastmod>Mon, 07 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-849-A-BLOCK-THUMB.jpg</image:loc>
+            <image:title>Frost and Fire: NATO Tests High North Armor as Israel Debuts Next-Gen Interceptor</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 07 Dec 2026 15:49:02 +0000</news:publication_date>
+            <news:title>Frost and Fire: NATO Tests High North Armor as Israel Debuts Next-Gen Interceptor</news:title>
+            
+            <news:keywords>NATO High North, Arctic Warfare, Israeli Air Defense, Deterrence, Kola Peninsula, Sub-Zero Logistics</news:keywords>
             
         </news:news>
     </url>
@@ -9717,7 +9765,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-08</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
