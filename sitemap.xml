@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-11</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-11</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -66,6 +66,54 @@
         <priority>0.4</priority>
     </url>
     <!-- Article pages with Google News sitemap extension -->
+    
+    <url>
+        <loc>https://neodymium.world/articles/modi-s-2026-defense-push-atmanirbhar-bharat-delivers-operational-edge-021153.html</loc>
+        <lastmod>Fri, 11 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBwaU7Y577LzCh_9F9wwyHPIWMP0YwjHKM1b8bhSqplQjjrOLe1n_PdpVoRcnoBp0y7mh9FuO_JCBDE6QkLEfsFvjVSdMRjF3U5254_ziRoT17K_O9datn0laDVgYZPM1Ih8DM7nWlXcN3mH9RH1EL3z5evXZioCEnjeX1x1aB1St7V7JgrYU8LOxDvT0/s72-c/Defence_Manufacturing_TEJAS_Navy_Air_Force.jpg</image:loc>
+            <image:title>Modi&#39;s 2026 Defense Push: Atmanirbhar Bharat Delivers Operational Edge</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 11 Dec 2026 15:40:00 +0000</news:publication_date>
+            <news:title>Modi&#39;s 2026 Defense Push: Atmanirbhar Bharat Delivers Operational Edge</news:title>
+            
+            <news:keywords>Atmanirbhar Bharat, Indian Defense 2026, Operation Sindoor, Border Deterrence, Ministry of Defence</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/delhi-and-jerusalem-forge-a-deeper-defense-and-technology-nexus-021195.html</loc>
+        <lastmod>Fri, 11 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAW43pdvRooHbVj1xNgs8T316FC-PDqe6uPgVJGEzQjwK4oEuhJ4CdTHXys3l3w-OmOIejvGfYSudykGdNhNisLMvvV2a1TfIJnKtGznI1BvEIGcb8nhBCj6ds2D298dRSuo229pC-TXaLgkDdNxC5daxjdO6QCR5btQslxtZ3npIAjB08mDbh-2Ks9jE/s72-c/Jaishankar_Yair_Lapid.jpg</image:loc>
+            <image:title>Delhi and Jerusalem Forge a Deeper Defense and Technology Nexus</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 11 Dec 2026 15:38:00 +0000</news:publication_date>
+            <news:title>Delhi and Jerusalem Forge a Deeper Defense and Technology Nexus</news:title>
+            
+            <news:keywords>India Israel Relations, Atmanirbhar Bharat, Defense Technology, S Jaishankar, Geopolitics, Military Industrial Complex</news:keywords>
+            
+        </news:news>
+    </url>
     
     <url>
         <loc>https://neodymium.world/articles/global-arsenal-realignment-arctic-frontiers-and-layered-defense-838095.html</loc>
@@ -9765,7 +9813,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-11</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
