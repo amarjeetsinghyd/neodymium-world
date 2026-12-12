@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-11</lastmod>
+        <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-11</lastmod>
+        <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -9548,6 +9548,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/autonomous-cyber-defense-how-mozilla-s-gpt-6-cyber-pipeline-neutralizes-zero-day-103277.html</loc>
+        <lastmod>Fri, 11 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/1280px-MQ-9_Reaper_UAV_%28cropped%29.jpg</image:loc>
+            <image:title>Autonomous Cyber Defense: How Mozilla&#39;s GPT-6 Cyber Pipeline Neutralizes Zero-Days</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 11 Dec 2026 00:00:00 GMT</news:publication_date>
+            <news:title>Autonomous Cyber Defense: How Mozilla&#39;s GPT-6 Cyber Pipeline Neutralizes Zero-Days</news:title>
+            
+            <news:keywords>GPT-6 Cyber, Cybersecurity, Zero-Day Vulnerabilities, Mozilla Firefox, AI Cyber Defense, Software Supply Chain</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/b2b-gtm-ai-driven-noise-reduction-is-the-real-growth-hack-071787.html</loc>
         <lastmod>Sat, 25 Ju</lastmod>
         <changefreq>never</changefreq>
@@ -9813,7 +9837,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-11</lastmod>
+        <lastmod>2026-12-12</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
@@ -9831,6 +9855,30 @@
             <news:title>Gemini Enterprise: From Pilot to Production Playbook</news:title>
             
             <news:keywords>Gemini Enterprise, AI Deployment, Enterprise AI, Google Cloud, ROI, Data Grounding, AI Strategy, Atmanirbhar Bharat, Defense Tech</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/gpt-6-3-astra-and-the-dawn-of-low-cost-algorithmic-dominance-103245.html</loc>
+        <lastmod>Fri, 11 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Astra_MK-1_closeup.png/1280px-Astra_MK-1_closeup.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail</image:loc>
+            <image:title>GPT-6.3 Astra and the Dawn of Low-Cost Algorithmic Dominance</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 11 Dec 2026 19:00:00 GMT</news:publication_date>
+            <news:title>GPT-6.3 Astra and the Dawn of Low-Cost Algorithmic Dominance</news:title>
+            
+            <news:keywords>GPT-6.3 Astra, Algorithmic Warfare, Dual-Use AI, Defense-Industrial Complex, Multi-Modal Intelligence</news:keywords>
             
         </news:news>
     </url>
