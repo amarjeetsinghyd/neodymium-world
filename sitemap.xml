@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-13</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-13</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -66,6 +66,54 @@
         <priority>0.4</priority>
     </url>
     <!-- Article pages with Google News sitemap extension -->
+    
+    <url>
+        <loc>https://neodymium.world/articles/retaining-the-edge-congress-targets-troop-pay-as-amc-overhauls-supply-chains-280239.html</loc>
+        <lastmod>Mon, 14 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-850-FULL-SHOW-THUMB.png</image:loc>
+            <image:title>Retaining the Edge: Congress Targets Troop Pay as AMC Overhauls Supply Chains</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 14 Dec 2026 14:07:53 +0000</news:publication_date>
+            <news:title>Retaining the Edge: Congress Targets Troop Pay as AMC Overhauls Supply Chains</news:title>
+            
+            <news:keywords>Military Pay Raise, Army Materiel Command, Defense Budget, Troop Retention, Organic Industrial Base, Contested Logistics</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/forging-the-arsenal-army-materiel-command-accelerates-production-280258.html</loc>
+        <lastmod>Mon, 14 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-850-B-BLOCK-THUMB.jpg</image:loc>
+            <image:title>Forging the Arsenal: Army Materiel Command Accelerates Production</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 14 Dec 2026 14:07:35 +0000</news:publication_date>
+            <news:title>Forging the Arsenal: Army Materiel Command Accelerates Production</news:title>
+            
+            <news:keywords>Army Materiel Command, Defense Logistics, Munitions Production, Supply Chain Security, Defense Modernization</news:keywords>
+            
+        </news:news>
+    </url>
     
     <url>
         <loc>https://neodymium.world/articles/navy-chief-draws-red-lines-on-dual-use-ports-and-ssn-expansion-188055.html</loc>
@@ -9885,7 +9933,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-13</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
