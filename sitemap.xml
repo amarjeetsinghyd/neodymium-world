@@ -164,6 +164,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/global-defense-revenue-hits-record-766b-as-deterrence-economics-shift-433813.html</loc>
+        <lastmod>Mon, 14 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-D-BLOCK-THUMB.jpg</image:loc>
+            <image:title>Global Defense Revenue Hits Record $766B as Deterrence Economics Shift</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 14 Dec 2026 14:06:47 +0000</news:publication_date>
+            <news:title>Global Defense Revenue Hits Record $766B as Deterrence Economics Shift</news:title>
+            
+            <news:keywords>Defense Industry, NATO Rearmament, Precision Guided Munitions, Defense Contracting, Supply Chain Security</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/navy-chief-draws-red-lines-on-dual-use-ports-and-ssn-expansion-188055.html</loc>
         <lastmod>Sat, 12 De</lastmod>
         <changefreq>never</changefreq>
@@ -255,6 +279,30 @@
             <news:title>Ghost in the Airframe: How a Single Snapshot Decimated Operation Sindoor Myths</news:title>
             
             <news:keywords>IAF Rafale, Operation Sindoor, Indian Air Force, Military Intelligence, Atmanirbhar Bharat, South Asian Geopolitics</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/software-supply-chain-poisoning-hits-us-air-force-devsecops-core-433996.html</loc>
+        <lastmod>Thu, 10 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-10T175116Z_2_LYNXMPEMB923I_RTROPTP_4_CHINA-CYBERSECURITY.jpg</image:loc>
+            <image:title>Software Supply Chain Poisoning Hits US Air Force DevSecOps Core</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 10 Dec 2026 18:24:15 +0000</news:publication_date>
+            <news:title>Software Supply Chain Poisoning Hits US Air Force DevSecOps Core</news:title>
+            
+            <news:keywords>US Air Force, Platform One, DevSecOps, Cybersecurity, Supply Chain Attacks, China Cyber Threats</news:keywords>
             
         </news:news>
     </url>
