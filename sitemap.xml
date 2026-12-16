@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-14</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-14</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -66,6 +66,54 @@
         <priority>0.4</priority>
     </url>
     <!-- Article pages with Google News sitemap extension -->
+    
+    <url>
+        <loc>https://neodymium.world/articles/pentagon-crowns-four-winners-in-drone-bomber-gauntlet-379538.html</loc>
+        <lastmod>Tue, 15 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/1280px-MQ-9_Reaper_UAV_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail</image:loc>
+            <image:title>Pentagon Crowns Four Winners in Drone Bomber Gauntlet</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 15 Dec 2026 19:29:55 +0000</news:publication_date>
+            <news:title>Pentagon Crowns Four Winners in Drone Bomber Gauntlet</news:title>
+            
+            <news:keywords>Drone Dominance Program, Gauntlet 2.5, Tactical Drones, Pentagon Procurement, Autonomous Strike</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/pentagon-faces-strict-ndaa-mandates-over-prediction-market-insider-trading-379625.html</loc>
+        <lastmod>Mon, 14 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>Pentagon Faces Strict NDAA Mandates Over Prediction Market Insider Trading</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 14 Dec 2026 21:15:04 +0000</news:publication_date>
+            <news:title>Pentagon Faces Strict NDAA Mandates Over Prediction Market Insider Trading</news:title>
+            
+            <news:keywords>NDAA 2027, Insider Trading, Prediction Markets, Pentagon Policy, Defense Ethics</news:keywords>
+            
+        </news:news>
+    </url>
     
     <url>
         <loc>https://neodymium.world/articles/retaining-the-edge-congress-targets-troop-pay-as-amc-overhauls-supply-chains-280239.html</loc>
@@ -9933,7 +9981,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-14</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
