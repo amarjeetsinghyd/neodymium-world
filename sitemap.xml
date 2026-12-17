@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -788,6 +788,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/amazon-retries-enterprise-software-with-aws-quick-ai-agents-504908.html</loc>
+        <lastmod>Mon, 30 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-500x500.jpg</image:loc>
+            <image:title>Amazon Retries Enterprise Software With AWS Quick AI Agents</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 30 Nov 2026 20:13:36 +0000</news:publication_date>
+            <news:title>Amazon Retries Enterprise Software With AWS Quick AI Agents</news:title>
+            
+            <news:keywords>AWS Quick, Enterprise AI, Amazon WorkDocs, Productivity Software, AI Agents</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/mh-60r-romeo-fleet-complete-upgrading-india-s-asw-edge-818693.html</loc>
         <lastmod>Fri, 27 No</lastmod>
         <changefreq>never</changefreq>
@@ -1503,6 +1527,30 @@
             <news:title>The Succession Battle Shaping the House Armed Services Committee</news:title>
             
             <news:keywords>HASC Leadership, House Armed Services Committee, Trent Kelly, Ronny Jackson, Mike Rogers, Defense Authorization</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/when-infrastructure-fractures-decoding-outages-versus-cyberattacks-504965.html</loc>
+        <lastmod>Thu, 19 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2201630098-500x500.jpg</image:loc>
+            <image:title>When Infrastructure Fractures: Decoding Outages Versus Cyberattacks</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 19 Nov 2026 11:13:01 +0000</news:publication_date>
+            <news:title>When Infrastructure Fractures: Decoding Outages Versus Cyberattacks</news:title>
+            
+            <news:keywords>Cyber Warfare, Critical Infrastructure, IT Outages, Network Security, Threat Intelligence</news:keywords>
             
         </news:news>
     </url>
@@ -10029,7 +10077,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         

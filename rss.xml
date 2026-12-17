@@ -22,41 +22,5 @@
     <!-- Self-referencing atom:link is required by RSS validators -->
     <atom:link href="https://neodymium.world/rss.xml" rel="self" type="application/rss+xml" />
     
-    <item>
-      <title>Pentagon Crowns Four Winners in Drone Bomber Gauntlet</title>
-      <link>https://neodymium.world/articles/pentagon-crowns-four-winners-in-drone-bomber-gauntlet-379538.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/pentagon-crowns-four-winners-in-drone-bomber-gauntlet-379538.html</guid>
-      <pubDate>Tue, 15 Dec 2026 19:29:55 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        The Pentagon has selected four winners in the Gauntlet 2.5 drone bomber competition, fast-tracking reusable, man-packable robotic strike assets for immediate battlefield deployment.
-        
-        [SPLIT]
-        ⚡ The initiative shifts focus from traditional one-way attack munitions to reusable, man-packable tactical bomber drones.
-        [SPLIT]
-        ⚡ The Pentagon has allocated roughly $32 million to procure up to 1,200 prototype systems with strict five-month delivery windows.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/pentagon-crowns-four-winners-in-drone-bomber-gauntlet-379538.html
-      ]]></description>
-      
-      <category>Drone Dominance Program</category>
-      
-      <category>Gauntlet 2.5</category>
-      
-      <category>Tactical Drones</category>
-      
-      <category>Pentagon Procurement</category>
-      
-      <category>Autonomous Strike</category>
-      
-      
-      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/1280px-MQ-9_Reaper_UAV_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" length="0" type="image/jpeg" />
-      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/1280px-MQ-9_Reaper_UAV_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/1280px-MQ-9_Reaper_UAV_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" />
-      
-    </item>
-    
   </channel>
 </rss>
