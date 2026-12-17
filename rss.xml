@@ -22,5 +22,77 @@
     <!-- Self-referencing atom:link is required by RSS validators -->
     <atom:link href="https://neodymium.world/rss.xml" rel="self" type="application/rss+xml" />
     
+    <item>
+      <title>The 2026 AI Inflection: Bifurcated Tech, Cyber War, and Capital Strain</title>
+      <link>https://neodymium.world/articles/the-2026-ai-inflection-bifurcated-tech-cyber-war-and-capital-strain-533564.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-2026-ai-inflection-bifurcated-tech-cyber-war-and-capital-strain-533564.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:40:09 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        AI in 2026: Trillion-dollar IPOs, recursive self-improvement breakthroughs, state-sponsored cyber breaches, and a $5.8T hardware scramble. Here is what changed the global strategic balance.
+        
+        [SPLIT]
+        ⚡ AI-enabled cyber attacks have successfully infiltrated critical federal agency networks faster than legacy defense systems can respond.
+        [SPLIT]
+        ⚡ Recursive self-improvement mechanisms are accelerating software development cycles, with AI tools now driving up to 80% of code generation speedups.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-2026-ai-inflection-bifurcated-tech-cyber-war-and-capital-strain-533564.html
+      ]]></description>
+      
+      <category>Artificial Intelligence 2026</category>
+      
+      <category>US-China Tech War</category>
+      
+      <category>AI Cyberattacks</category>
+      
+      <category>Recursive Self Improvement</category>
+      
+      <category>Semiconductor Supply Chain</category>
+      
+      
+      <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" length="0" type="image/jpeg" />
+      <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" />
+      
+    </item>
+    
+    <item>
+      <title>The Great Bot Takeover: AI Supremacy and the New Digital Frontier</title>
+      <link>https://neodymium.world/articles/the-great-bot-takeover-ai-supremacy-and-the-new-digital-frontier-533581.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-great-bot-takeover-ai-supremacy-and-the-new-digital-frontier-533581.html</guid>
+      <pubDate>Wed, 16 Dec 2026 14:10:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Bots now outnumber humans online, G20 leaders are locking horns over AI governance, and geopolitical tech fragmentation is accelerating. Here is your strategic breakdown.
+        
+        [SPLIT]
+        ⚡ The G20 summit exposed severe fractures in global AI governance, with the US rejecting binding global rules while Beijing pitches its own multilateral body.
+        [SPLIT]
+        ⚡ State-sponsored actors and cyber syndicates are increasingly weaponizing commercial AI tools for foreign recruitment and operational evasion.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-great-bot-takeover-ai-supremacy-and-the-new-digital-frontier-533581.html
+      ]]></description>
+      
+      <category>AI Governance</category>
+      
+      <category>Bot Takeover</category>
+      
+      <category>G20 AI Clash</category>
+      
+      <category>Geopolitical Tech</category>
+      
+      <category>Cyber Security</category>
+      
+      
+      <enclosure url="https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818" length="0" type="image/jpeg" />
+      <media:content url="https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818" />
+      
+    </item>
+    
   </channel>
 </rss>
