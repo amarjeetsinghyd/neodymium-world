@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-17</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-17</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -68,6 +68,30 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/moscow-s-space-blackout-russia-abandons-un-satellite-treaty-589668.html</loc>
+        <lastmod>Thu, 17 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://breakingdefense.com/wp-content/uploads/sites/13/2023/12/Screen-Shot-2023-12-16-at-10.53.21-AM-e1716998768725-1024x576.png</image:loc>
+            <image:title>Moscow’s Space Blackout: Russia Abandons UN Satellite Treaty</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 17 Dec 2026 13:57:00 +0000</news:publication_date>
+            <news:title>Moscow’s Space Blackout: Russia Abandons UN Satellite Treaty</news:title>
+            
+            <news:keywords>Russia Space Forces, UN Registration Convention, Space Domain Awareness, Counterspace Warfare, Cosmos Satellites, Military Space Strategy</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/the-2026-ai-inflection-bifurcated-tech-cyber-war-and-capital-strain-533564.html</loc>
         <lastmod>Thu, 17 De</lastmod>
         <changefreq>never</changefreq>
@@ -87,6 +111,30 @@
             <news:title>The 2026 AI Inflection: Bifurcated Tech, Cyber War, and Capital Strain</news:title>
             
             <news:keywords>Artificial Intelligence 2026, US-China Tech War, AI Cyberattacks, Recursive Self Improvement, Semiconductor Supply Chain</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/the-mecca-pact-and-beyond-how-2026-reshaped-middle-eastern-security-architecture-589731.html</loc>
+        <lastmod>Thu, 17 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MEDD19-pb-1024x576.png</image:loc>
+            <image:title>The Mecca Pact and Beyond: How 2026 Reshaped Middle Eastern Security Architecture</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 17 Dec 2026 08:33:00 +0000</news:publication_date>
+            <news:title>The Mecca Pact and Beyond: How 2026 Reshaped Middle Eastern Security Architecture</news:title>
+            
+            <news:keywords>Mecca Pact, Saudi Arabia Defense, Turkish Aerospace, Iran Conflict, Middle East Security, Defense Localization</news:keywords>
             
         </news:news>
     </url>
@@ -10125,7 +10173,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-17</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         

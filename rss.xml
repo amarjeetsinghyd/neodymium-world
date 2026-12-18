@@ -23,6 +23,44 @@
     <atom:link href="https://neodymium.world/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Moscow’s Space Blackout: Russia Abandons UN Satellite Treaty</title>
+      <link>https://neodymium.world/articles/moscow-s-space-blackout-russia-abandons-un-satellite-treaty-589668.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/moscow-s-space-blackout-russia-abandons-un-satellite-treaty-589668.html</guid>
+      <pubDate>Thu, 17 Dec 2026 13:57:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Russia has stopped registering military satellites with the UN under the 1974 Registration Convention. As Moscow embraces orbital opacity, the crumbling rules-based space order risks accelerating LEO gray-zone conflict.
+        
+        [SPLIT]
+        ⚡ Russian internal domestic legislation passed in July 2025 is being leveraged to codify strategic opacity across its defense space assets, disregarding international treaty commitments.
+        [SPLIT]
+        ⚡ Tactical tracking by US Space Command and commercial SSA networks remains functional, but the structural loss of legal registration deepens orbital gray-zone ambiguity.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/moscow-s-space-blackout-russia-abandons-un-satellite-treaty-589668.html
+      ]]></description>
+      
+      <category>Russia Space Forces</category>
+      
+      <category>UN Registration Convention</category>
+      
+      <category>Space Domain Awareness</category>
+      
+      <category>Counterspace Warfare</category>
+      
+      <category>Cosmos Satellites</category>
+      
+      <category>Military Space Strategy</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2023/12/Screen-Shot-2023-12-16-at-10.53.21-AM-e1716998768725-1024x576.png" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2023/12/Screen-Shot-2023-12-16-at-10.53.21-AM-e1716998768725-1024x576.png" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2023/12/Screen-Shot-2023-12-16-at-10.53.21-AM-e1716998768725-1024x576.png" />
+      
+    </item>
+    
+    <item>
       <title>The 2026 AI Inflection: Bifurcated Tech, Cyber War, and Capital Strain</title>
       <link>https://neodymium.world/articles/the-2026-ai-inflection-bifurcated-tech-cyber-war-and-capital-strain-533564.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/the-2026-ai-inflection-bifurcated-tech-cyber-war-and-capital-strain-533564.html</guid>
@@ -55,42 +93,6 @@
       <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" length="0" type="image/jpeg" />
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" />
-      
-    </item>
-    
-    <item>
-      <title>The Great Bot Takeover: AI Supremacy and the New Digital Frontier</title>
-      <link>https://neodymium.world/articles/the-great-bot-takeover-ai-supremacy-and-the-new-digital-frontier-533581.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/the-great-bot-takeover-ai-supremacy-and-the-new-digital-frontier-533581.html</guid>
-      <pubDate>Wed, 16 Dec 2026 14:10:00 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        Bots now outnumber humans online, G20 leaders are locking horns over AI governance, and geopolitical tech fragmentation is accelerating. Here is your strategic breakdown.
-        
-        [SPLIT]
-        ⚡ The G20 summit exposed severe fractures in global AI governance, with the US rejecting binding global rules while Beijing pitches its own multilateral body.
-        [SPLIT]
-        ⚡ State-sponsored actors and cyber syndicates are increasingly weaponizing commercial AI tools for foreign recruitment and operational evasion.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/the-great-bot-takeover-ai-supremacy-and-the-new-digital-frontier-533581.html
-      ]]></description>
-      
-      <category>AI Governance</category>
-      
-      <category>Bot Takeover</category>
-      
-      <category>G20 AI Clash</category>
-      
-      <category>Geopolitical Tech</category>
-      
-      <category>Cyber Security</category>
-      
-      
-      <enclosure url="https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818" length="0" type="image/jpeg" />
-      <media:content url="https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818" />
       
     </item>
     

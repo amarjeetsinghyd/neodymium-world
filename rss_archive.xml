@@ -23,6 +23,44 @@
     <atom:link href="https://neodymium.world/rss_archive.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Moscow’s Space Blackout: Russia Abandons UN Satellite Treaty</title>
+      <link>https://neodymium.world/articles/moscow-s-space-blackout-russia-abandons-un-satellite-treaty-589668.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/moscow-s-space-blackout-russia-abandons-un-satellite-treaty-589668.html</guid>
+      <pubDate>Thu, 17 Dec 2026 13:57:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Russia has stopped registering military satellites with the UN under the 1974 Registration Convention. As Moscow embraces orbital opacity, the crumbling rules-based space order risks accelerating LEO gray-zone conflict.
+        
+        [SPLIT]
+        ⚡ Russian internal domestic legislation passed in July 2025 is being leveraged to codify strategic opacity across its defense space assets, disregarding international treaty commitments.
+        [SPLIT]
+        ⚡ Tactical tracking by US Space Command and commercial SSA networks remains functional, but the structural loss of legal registration deepens orbital gray-zone ambiguity.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/moscow-s-space-blackout-russia-abandons-un-satellite-treaty-589668.html
+      ]]></description>
+      
+      <category>Russia Space Forces</category>
+      
+      <category>UN Registration Convention</category>
+      
+      <category>Space Domain Awareness</category>
+      
+      <category>Counterspace Warfare</category>
+      
+      <category>Cosmos Satellites</category>
+      
+      <category>Military Space Strategy</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2023/12/Screen-Shot-2023-12-16-at-10.53.21-AM-e1716998768725-1024x576.png" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2023/12/Screen-Shot-2023-12-16-at-10.53.21-AM-e1716998768725-1024x576.png" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2023/12/Screen-Shot-2023-12-16-at-10.53.21-AM-e1716998768725-1024x576.png" />
+      
+    </item>
+    
+    <item>
       <title>The 2026 AI Inflection: Bifurcated Tech, Cyber War, and Capital Strain</title>
       <link>https://neodymium.world/articles/the-2026-ai-inflection-bifurcated-tech-cyber-war-and-capital-strain-533564.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/the-2026-ai-inflection-bifurcated-tech-cyber-war-and-capital-strain-533564.html</guid>
@@ -55,6 +93,44 @@
       <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" length="0" type="image/jpeg" />
       <media:content url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aerial_photograph_of_Globalfoundries_Dresden.jpg/1280px-Aerial_photograph_of_Globalfoundries_Dresden.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" />
+      
+    </item>
+    
+    <item>
+      <title>The Mecca Pact and Beyond: How 2026 Reshaped Middle Eastern Security Architecture</title>
+      <link>https://neodymium.world/articles/the-mecca-pact-and-beyond-how-2026-reshaped-middle-eastern-security-architecture-589731.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-mecca-pact-and-beyond-how-2026-reshaped-middle-eastern-security-architecture-589731.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:33:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        The war with Iran and the birth of the Mecca Pact (Saudi Arabia, Turkey, Pakistan) have fundamentally reordered Middle Eastern security. Here is how defense localization and Turkish aerospace exports are rewriting strategic assumptions for 2027.
+        
+        [SPLIT]
+        ⚡ Gulf states are pivoting from turn-key Western defense acquisitions toward aggressive domestic localization through entities like SAMI and EDGE Group.
+        [SPLIT]
+        ⚡ Ankara&#39;s defense export surge is filling critical procurement gaps across the Middle East, challenging traditional US and European defense primes.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-mecca-pact-and-beyond-how-2026-reshaped-middle-eastern-security-architecture-589731.html
+      ]]></description>
+      
+      <category>Mecca Pact</category>
+      
+      <category>Saudi Arabia Defense</category>
+      
+      <category>Turkish Aerospace</category>
+      
+      <category>Iran Conflict</category>
+      
+      <category>Middle East Security</category>
+      
+      <category>Defense Localization</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MEDD19-pb-1024x576.png" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MEDD19-pb-1024x576.png" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MEDD19-pb-1024x576.png" />
       
     </item>
     
@@ -871,78 +947,6 @@
       <enclosure url="https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840" length="0" type="image/jpeg" />
       <media:content url="https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840" />
-      
-    </item>
-    
-    <item>
-      <title>Big Pharma Absorbs the AI Shockwave from Within</title>
-      <link>https://neodymium.world/articles/big-pharma-absorbs-the-ai-shockwave-from-within-507132.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/big-pharma-absorbs-the-ai-shockwave-from-within-507132.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        Silicon Valley tech labs are boldly claiming they will render traditional drug companies obsolete. But behind closed doors, Big Pharma is quietly absorbing AI into its operational DNA.
-        
-        [SPLIT]
-        ⚡ Despite multi-billion-dollar valuations and spinouts like Isomorphic Labs, tech entities still lack the complex regulatory and manufacturing apparatus required to scale drugs globally.
-        [SPLIT]
-        ⚡ Pfizer&#39;s Chief Scientific Officer Chris Boshoff confirms that AI is quietly permeating every layer of the company, from multilingual safety reporting to molecular discovery.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/big-pharma-absorbs-the-ai-shockwave-from-within-507132.html
-      ]]></description>
-      
-      <category>Artificial Intelligence</category>
-      
-      <category>Pharmaceutical Industry</category>
-      
-      <category>Pfizer</category>
-      
-      <category>Drug Development</category>
-      
-      <category>Tech Disruption</category>
-      
-      
-      <enclosure url="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" length="0" type="image/jpeg" />
-      <media:content url="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" />
-      
-    </item>
-    
-    <item>
-      <title>Cloud One Breach Tests Pentagon&#39;s 2027 Zero Trust Mandate</title>
-      <link>https://neodymium.world/articles/cloud-one-breach-tests-pentagon-s-2027-zero-trust-mandate-561824.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/cloud-one-breach-tests-pentagon-s-2027-zero-trust-mandate-561824.html</guid>
-      <pubDate>Thu, 03 Dec 2026 16:36:58 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        A reported breach of the US Air Force&#39;s Cloud One platform serves as a harsh reality check for the Pentagon&#39;s 2027 zero trust modernization timeline. Read Alexander Sterling&#39;s deep-dive analysis.
-        
-        [SPLIT]
-        ⚡ Zero trust architects emphasize that successful intrusions occur within allowed access rules, pointing to policy execution failures rather than flaws in the foundational model.
-        [SPLIT]
-        ⚡ The Pentagon faces a rigid September 2027 deadline requiring all defense components to meet baseline zero trust security standards across 91 activities.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/cloud-one-breach-tests-pentagon-s-2027-zero-trust-mandate-561824.html
-      ]]></description>
-      
-      <category>Zero Trust</category>
-      
-      <category>Cloud One</category>
-      
-      <category>US Air Force</category>
-      
-      <category>Pentagon Cyber</category>
-      
-      <category>Defense IT Modernization</category>
-      
-      
-      <enclosure url="https://one.sightlinemg.com/wp-content/uploads/2026/12/9865559.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://one.sightlinemg.com/wp-content/uploads/2026/12/9865559.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://one.sightlinemg.com/wp-content/uploads/2026/12/9865559.jpg" />
       
     </item>
     
