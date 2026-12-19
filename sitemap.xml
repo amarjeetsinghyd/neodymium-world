@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-19</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-19</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -68,6 +68,30 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/pentagon-promises-vs-congressional-gridlock-the-defense-industrial-base-squeeze-674162.html</loc>
+        <lastmod>Fri, 18 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://cdn.defenseone.com/media/img/cd/2026/12/18/Screenshot_2026_12_18_at_8.43.18PM/thumb.png</image:loc>
+            <image:title>Pentagon Promises vs. Congressional Gridlock: The Defense Industrial Base Squeeze</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 18 Dec 2026 20:48:54 -0500</news:publication_date>
+            <news:title>Pentagon Promises vs. Congressional Gridlock: The Defense Industrial Base Squeeze</news:title>
+            
+            <news:keywords>Defense Industrial Base, NDAA, Solid Rocket Motors, L3Harris, Pentagon Procurement</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/bypassing-the-pentagon-s-acquisition-trap-via-allied-tech-integration-619267.html</loc>
         <lastmod>Fri, 18 De</lastmod>
         <changefreq>never</changefreq>
@@ -87,6 +111,30 @@
             <news:title>Bypassing the Pentagon’s Acquisition Trap via Allied Tech Integration</news:title>
             
             <news:keywords>Pentagon Acquisition, AUKUS Pillar II, ADTF, Defense Modernization, Foreign Comparative Testing, Military Innovation</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/federal-court-blocks-dhs-plan-tying-1b-counterterrorism-grants-to-state-policy-674449.html</loc>
+        <lastmod>Thu, 17 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://cdn.defenseone.com/media/img/cd/2026/12/17/20261217_FEMA_Dragos_Condrea-2/thumb.jpg</image:loc>
+            <image:title>Federal Court Blocks DHS Plan Tying $1B Counterterrorism Grants to State Policy</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 17 Dec 2026 14:00:00 -0500</news:publication_date>
+            <news:title>Federal Court Blocks DHS Plan Tying $1B Counterterrorism Grants to State Policy</news:title>
+            
+            <news:keywords>FEMA, Homeland Security, Counterterrorism Grants, Department of Homeland Security, Constitutional Spending Clause, Interagency Coordination</news:keywords>
             
         </news:news>
     </url>
@@ -10221,7 +10269,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-19</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
