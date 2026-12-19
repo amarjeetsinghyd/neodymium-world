@@ -116,6 +116,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/the-hollywood-campaign-to-rehab-longevity-science-s-image-703726.html</loc>
+        <lastmod>Fri, 18 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>The Hollywood Campaign to Rehab Longevity Science’s Image</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 18 Dec 2026 10:00:00 +0000</news:publication_date>
+            <news:title>The Hollywood Campaign to Rehab Longevity Science’s Image</news:title>
+            
+            <news:keywords>Longevity Research, ARPA-H, Biotech Public Relations, Aging Biology, Biomedical Ethics</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/federal-court-blocks-dhs-plan-tying-1b-counterterrorism-grants-to-state-policy-674449.html</loc>
         <lastmod>Thu, 17 De</lastmod>
         <changefreq>never</changefreq>
@@ -255,6 +279,30 @@
             <news:title>The Great Bot Takeover: AI Supremacy and the New Digital Frontier</news:title>
             
             <news:keywords>AI Governance, Bot Takeover, G20 AI Clash, Geopolitical Tech, Cyber Security</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/the-great-synthetic-inundation-how-bots-conquered-the-web-703759.html</loc>
+        <lastmod>Wed, 16 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/IBM_Quantum_Computer_Demo_at_ITUWTSA_2024%2C_Delhi_2.jpg/1280px-IBM_Quantum_Computer_Demo_at_ITUWTSA_2024%2C_Delhi_2.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail</image:loc>
+            <image:title>The Great Synthetic Inundation: How Bots Conquered the Web</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Wed, 16 Dec 2026 14:00:00 +0000</news:publication_date>
+            <news:title>The Great Synthetic Inundation: How Bots Conquered the Web</news:title>
+            
+            <news:keywords>Bot Traffic, Cloudflare Radar, AI Training Scrappers, Post-Quantum Encryption, Autonomous Agents</news:keywords>
             
         </news:news>
     </url>
