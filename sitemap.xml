@@ -116,6 +116,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/the-50tb-ghosting-how-a-pbs-affiliate-lost-and-found-70-years-of-history-790258.html</loc>
+        <lastmod>Fri, 18 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-500x500.jpg</image:loc>
+            <image:title>The 50TB Ghosting: How a PBS Affiliate Lost and Found 70 Years of History</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 18 Dec 2026 22:55:08 +0000</news:publication_date>
+            <news:title>The 50TB Ghosting: How a PBS Affiliate Lost and Found 70 Years of History</news:title>
+            
+            <news:keywords>Cloud Storage Risk, Data Recovery, Infrastructure Vulnerability, Iron Mountain, Backup Strategy</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/pentagon-promises-vs-congressional-gridlock-the-defense-industrial-base-squeeze-674162.html</loc>
         <lastmod>Fri, 18 De</lastmod>
         <changefreq>never</changefreq>
@@ -135,6 +159,30 @@
             <news:title>Pentagon Promises vs. Congressional Gridlock: The Defense Industrial Base Squeeze</news:title>
             
             <news:keywords>Defense Industrial Base, NDAA, Solid Rocket Motors, L3Harris, Pentagon Procurement</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/the-silent-heist-inside-the-sophisticated-return-of-digital-skimming-790277.html</loc>
+        <lastmod>Fri, 18 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-500x500.jpg</image:loc>
+            <image:title>The Silent Heist: Inside the Sophisticated Return of Digital Skimming</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 18 Dec 2026 17:23:52 +0000</news:publication_date>
+            <news:title>The Silent Heist: Inside the Sophisticated Return of Digital Skimming</news:title>
+            
+            <news:keywords>Digital Skimming, WebRTC Exfiltration, Supply Chain Security, Cyber Threats, E-Commerce Security</news:keywords>
             
         </news:news>
     </url>

@@ -97,6 +97,42 @@
     </item>
     
     <item>
+      <title>The 50TB Ghosting: How a PBS Affiliate Lost and Found 70 Years of History</title>
+      <link>https://neodymium.world/articles/the-50tb-ghosting-how-a-pbs-affiliate-lost-and-found-70-years-of-history-790258.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-50tb-ghosting-how-a-pbs-affiliate-lost-and-found-70-years-of-history-790258.html</guid>
+      <pubDate>Fri, 18 Dec 2026 22:55:08 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        When their cloud provider vanished into thin air, a PBS station nearly lost 70 years of local history. Here is what the St. Louis affiliate&#39;s 50TB data nightmare reveals about modern infrastructure fragility.
+        
+        [SPLIT]
+        ⚡ The defunct vendor, Open Source Storage, left behind unpaid state filings and zero operational continuity, stranding critical client assets inside hardware cages.
+        [SPLIT]
+        ⚡ Courts ultimately forced Iron Mountain to surrender physical hardware containing the data, requiring specialized third-party extraction to protect neighboring server integrity.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-50tb-ghosting-how-a-pbs-affiliate-lost-and-found-70-years-of-history-790258.html
+      ]]></description>
+      
+      <category>Cloud Storage Risk</category>
+      
+      <category>Data Recovery</category>
+      
+      <category>Infrastructure Vulnerability</category>
+      
+      <category>Iron Mountain</category>
+      
+      <category>Backup Strategy</category>
+      
+      
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-500x500.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-500x500.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-500x500.jpg" />
+      
+    </item>
+    
+    <item>
       <title>Pentagon Promises vs. Congressional Gridlock: The Defense Industrial Base Squeeze</title>
       <link>https://neodymium.world/articles/pentagon-promises-vs-congressional-gridlock-the-defense-industrial-base-squeeze-674162.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/pentagon-promises-vs-congressional-gridlock-the-defense-industrial-base-squeeze-674162.html</guid>
@@ -129,6 +165,42 @@
       <enclosure url="https://cdn.defenseone.com/media/img/cd/2026/12/18/Screenshot_2026_12_18_at_8.43.18PM/thumb.png" length="0" type="image/jpeg" />
       <media:content url="https://cdn.defenseone.com/media/img/cd/2026/12/18/Screenshot_2026_12_18_at_8.43.18PM/thumb.png" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://cdn.defenseone.com/media/img/cd/2026/12/18/Screenshot_2026_12_18_at_8.43.18PM/thumb.png" />
+      
+    </item>
+    
+    <item>
+      <title>The Silent Heist: Inside the Sophisticated Return of Digital Skimming</title>
+      <link>https://neodymium.world/articles/the-silent-heist-inside-the-sophisticated-return-of-digital-skimming-790277.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-silent-heist-inside-the-sophisticated-return-of-digital-skimming-790277.html</guid>
+      <pubDate>Fri, 18 Dec 2026 17:23:52 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Digital card skimmers are back, hitting major brands like Lowe&#39;s and Spectrum. Discover how attackers are bypassing traditional monitoring using WebRTC and AI-driven supply chain exploits.
+        
+        [SPLIT]
+        ⚡ Attackers are bypassing traditional security tools by leveraging WebRTC to exfiltrate credit card data through encrypted data channels.
+        [SPLIT]
+        ⚡ Compromises frequently occur via vulnerable third-party suppliers and embedded widgets rather than direct site breaches alone.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-silent-heist-inside-the-sophisticated-return-of-digital-skimming-790277.html
+      ]]></description>
+      
+      <category>Digital Skimming</category>
+      
+      <category>WebRTC Exfiltration</category>
+      
+      <category>Supply Chain Security</category>
+      
+      <category>Cyber Threats</category>
+      
+      <category>E-Commerce Security</category>
+      
+      
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-500x500.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-500x500.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-500x500.jpg" />
       
     </item>
     
@@ -867,82 +939,6 @@
       <enclosure url="https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-849-FULL-SHOW-THUMB.png" length="0" type="image/jpeg" />
       <media:content url="https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-849-FULL-SHOW-THUMB.png" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-849-FULL-SHOW-THUMB.png" />
-      
-    </item>
-    
-    <item>
-      <title>Unlocking Soviet Blueprints: HAL Korwa’s Push to Indigenize Russian Avionics</title>
-      <link>https://neodymium.world/articles/unlocking-soviet-blueprints-hal-korwa-s-push-to-indigenize-russian-avionics-742968.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/unlocking-soviet-blueprints-hal-korwa-s-push-to-indigenize-russian-avionics-742968.html</guid>
-      <pubDate>Tue, 08 Dec 2026 14:55:00 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        HAL Korwa’s ₹78.86 lakh Russian translation tender reveals a critical shift: India is translating original Soviet blueprints to indigenize spare parts, bypass global supply bottlenecks, and sustain IAF readiness. Strategic analysis by Amarjeet Singh.
-        
-        [SPLIT]
-        ⚡ The two-year mandate signals a structural effort toward indigenizing Russian-origin avionics spares rather than a one-off translation exercise.
-        [SPLIT]
-        ⚡ Ongoing geopolitical constraints on Russian defense exports necessitate local reverse-engineering and component fabrication within India.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/unlocking-soviet-blueprints-hal-korwa-s-push-to-indigenize-russian-avionics-742968.html
-      ]]></description>
-      
-      <category>HAL Korwa</category>
-      
-      <category>Indian Air Force</category>
-      
-      <category>Atmanirbhar Bharat</category>
-      
-      <category>Avionics Indigenization</category>
-      
-      <category>Su-30MKI MRO</category>
-      
-      <category>Defense Supply Chain</category>
-      
-      
-      <enclosure url="https://idrw.org/wp-content/uploads/2026/11/images-68.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://idrw.org/wp-content/uploads/2026/11/images-68.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://idrw.org/wp-content/uploads/2026/11/images-68.jpg" />
-      
-    </item>
-    
-    <item>
-      <title>Sovereign Spectrum: UK Firm Proposes Deep EW Technology Transfer for India’s AMCA</title>
-      <link>https://neodymium.world/articles/sovereign-spectrum-uk-firm-proposes-deep-ew-technology-transfer-for-india-s-amca-743041.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/sovereign-spectrum-uk-firm-proposes-deep-ew-technology-transfer-for-india-s-amca-743041.html</guid>
-      <pubDate>Tue, 08 Dec 2026 14:32:00 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        In a major bid for India&#39;s 5th-gen fighter program, UK-based AdiGroupè offers DRDO a step-wise tech transfer for the AMCA’s Electronic Warfare suite, covering up to 94GHz microwave solutions and deep mission reprogramming capabilities.
-        
-        [SPLIT]
-        ⚡ The proposed 41–94 GHz microwave spectrum access provides indigenous threat-library programming crucial for survival in dense A2/AD environments.
-        [SPLIT]
-        ⚡ Local reprogramming facilities remove foreign dependence for updating mission data files during active border contingencies along the LAC.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/sovereign-spectrum-uk-firm-proposes-deep-ew-technology-transfer-for-india-s-amca-743041.html
-      ]]></description>
-      
-      <category>AMCA</category>
-      
-      <category>DRDO</category>
-      
-      <category>Electronic Warfare</category>
-      
-      <category>Atmanirbhar Bharat</category>
-      
-      <category>LAC Deterrence</category>
-      
-      <category>India Defense</category>
-      
-      
-      <enclosure url="https://idrw.org/wp-content/uploads/2026/12/images-2026-12-08T133318.541.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://idrw.org/wp-content/uploads/2026/12/images-2026-12-08T133318.541.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://idrw.org/wp-content/uploads/2026/12/images-2026-12-08T133318.541.jpg" />
       
     </item>
     
