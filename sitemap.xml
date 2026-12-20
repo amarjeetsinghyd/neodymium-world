@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-20</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-20</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -66,6 +66,54 @@
         <priority>0.4</priority>
     </url>
     <!-- Article pages with Google News sitemap extension -->
+    
+    <url>
+        <loc>https://neodymium.world/articles/new-delhi-lays-down-hard-digital-borders-to-protect-youth-760654.html</loc>
+        <lastmod>Sat, 19 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://th-i.thgim.com/public/incoming/3nc2cw/article71834395.ece/alternates/LANDSCAPE_1200/vbk-social%20media%20children%20india-iStock-1395154390.jpg</image:loc>
+            <image:title>New Delhi Lays Down Hard Digital Borders to Protect Youth</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Sat, 19 Dec 2026 22:46:38 +0530</news:publication_date>
+            <news:title>New Delhi Lays Down Hard Digital Borders to Protect Youth</news:title>
+            
+            <news:keywords>NCPCR, Digital Personal Data Protection Act, Social Media Regulation, Child Safety, Atmanirbhar Bharat</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/gemini-helium-s-agentic-shift-dual-use-ai-and-the-race-for-edge-c4isr-superiorit-760711.html</loc>
+        <lastmod>Sat, 19 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://th-i.thgim.com/public/incoming/xybpwq/article71834243.ece/alternates/LANDSCAPE_1200/2026-09-08T110013Z_1855003550_RC28HEA1K0MI_RTRMADP_3_EU-ALPHABET-ANTITRUST-EXCLUSIVE.JPG</image:loc>
+            <image:title>Gemini Helium’s Agentic Shift: Dual-Use AI and the Race for Edge C4ISR Superiority</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Sat, 19 Dec 2026 12:13:52 +0530</news:publication_date>
+            <news:title>Gemini Helium’s Agentic Shift: Dual-Use AI and the Race for Edge C4ISR Superiority</news:title>
+            
+            <news:keywords>Gemini Helium, Military AI, C4ISR, Atmanirbhar Bharat, Dual-Use Tech, Agentic AI</news:keywords>
+            
+        </news:news>
+    </url>
     
     <url>
         <loc>https://neodymium.world/articles/pentagon-promises-vs-congressional-gridlock-the-defense-industrial-base-squeeze-674162.html</loc>
@@ -10317,7 +10365,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-20</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
