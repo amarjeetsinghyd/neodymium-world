@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -111,6 +111,30 @@
             <news:title>Gemini Helium’s Agentic Shift: Dual-Use AI and the Race for Edge C4ISR Superiority</news:title>
             
             <news:keywords>Gemini Helium, Military AI, C4ISR, Atmanirbhar Bharat, Dual-Use Tech, Agentic AI</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/l3harris-breaks-ground-on-1b-campus-as-pentagon-awaits-ndaa-852880.html</loc>
+        <lastmod>Sat, 19 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg</image:loc>
+            <image:title>L3Harris Breaks Ground on $1B Campus as Pentagon Awaits NDAA</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Sat, 19 Dec 2026 02:14:00 +0000</news:publication_date>
+            <news:title>L3Harris Breaks Ground on $1B Campus as Pentagon Awaits NDAA</news:title>
+            
+            <news:keywords>L3Harris, Solid Rocket Motors, NDAA 2027, Defense Industrial Base, Javelin Missile</news:keywords>
             
         </news:news>
     </url>
@@ -231,6 +255,30 @@
             <news:title>The Hollywood Campaign to Rehab Longevity Science’s Image</news:title>
             
             <news:keywords>Longevity Research, ARPA-H, Biotech Public Relations, Aging Biology, Biomedical Ethics</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/brussels-pours-1-billion-into-railguns-lasers-and-hypersonic-shields-for-2027-852920.html</loc>
+        <lastmod>Thu, 17 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2298941433.jpg</image:loc>
+            <image:title>Brussels Pours €1 Billion Into Railguns, Lasers, and Hypersonic Shields for 2027</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 17 Dec 2026 18:45:00 +0000</news:publication_date>
+            <news:title>Brussels Pours €1 Billion Into Railguns, Lasers, and Hypersonic Shields for 2027</news:title>
+            
+            <news:keywords>European Defense Fund, Hypersonic Defense, Directed Energy Weapons, Electromagnetic Railgun, EU Defense Modernization</news:keywords>
             
         </news:news>
     </url>
@@ -10413,7 +10461,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
