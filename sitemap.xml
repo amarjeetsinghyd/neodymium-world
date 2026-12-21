@@ -68,6 +68,54 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/the-pentagon-s-2026-cyber-pivot-from-shadows-to-strategic-strikes-890274.html</loc>
+        <lastmod>Mon, 21 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://breakingdefense.com/wp-content/uploads/sites/13/2024/10/241017_DVIDS_soldier_computers_7758907-scaled-e1729191253630-1024x577.jpg</image:loc>
+            <image:title>The Pentagon&#39;s 2026 Cyber Pivot: From Shadows to Strategic Strikes</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 21 Dec 2026 20:00:00 +0000</news:publication_date>
+            <news:title>The Pentagon&#39;s 2026 Cyber Pivot: From Shadows to Strategic Strikes</news:title>
+            
+            <news:keywords>Cyber Command, Operation Epic Fury, Cyber Magazine Depth, Cyber Effects-as-a-Service, Defense Modernization</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/sabotage-drones-and-the-reckoning-of-european-defense-890295.html</loc>
+        <lastmod>Mon, 21 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/EU-flag-e1790968111975.png</image:loc>
+            <image:title>Sabotage, Drones, and the Reckoning of European Defense</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 21 Dec 2026 17:00:00 +0000</news:publication_date>
+            <news:title>Sabotage, Drones, and the Reckoning of European Defense</news:title>
+            
+            <news:keywords>European Defense, Hybrid Warfare, NATO Strategy, Critical Infrastructure, Defense Industrial Base</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/new-delhi-lays-down-hard-digital-borders-to-protect-youth-760654.html</loc>
         <lastmod>Sat, 19 De</lastmod>
         <changefreq>never</changefreq>
