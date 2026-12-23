@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-22</lastmod>
+        <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-22</lastmod>
+        <lastmod>2026-12-23</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -66,6 +66,54 @@
         <priority>0.4</priority>
     </url>
     <!-- Article pages with Google News sitemap extension -->
+    
+    <url>
+        <loc>https://neodymium.world/articles/why-india-must-back-its-own-fighters-for-true-atmanirbharta-024480.html</loc>
+        <lastmod>Wed, 23 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgELCAepRTrtv9Tef1RN694JTNwDGFtkHFscpLA7JwMGp24ZjY1W5sMNdIPyB0Jm-73JfOGpBQX4uF9yK_d3Qh1plfcaSP0x8QBvYwW-Q3tl6VUzLFuYVk6Bfy9RLpyYJzAr8qu7IgD1B5kpMlAug2kMbPOsTKzOwH8HsiO17hBRdOYSGRfsHpjSsFr2dU/s72-c/LCA_Tejas_Fighter_Jet_HTT-40_Trainer_Aircraft.jpg</image:loc>
+            <image:title>Why India Must Back Its Own Fighters For True Atmanirbharta</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Wed, 23 Dec 2026 03:57:54 +0000</news:publication_date>
+            <news:title>Why India Must Back Its Own Fighters For True Atmanirbharta</news:title>
+            
+            <news:keywords>Indigenous Fighters, Atmanirbhar Bharat, IAF Modernization, Defense Sovereignty, Tejas MK2</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/scalp-mk-2-expanding-india-s-deep-strike-reach-024508.html</loc>
+        <lastmod>Wed, 23 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghb0GMdpMeXHK0bntScqnK20kd3WcWP95XTGrCug7aMqYzPQsD0_NsnpZDVHpLW_lvT3-oM1Ks3kSGyDaN6YcX_yk9OgULiRjTh8xKmtUvJXPBj9JbtR07jSatV3e52xbEURkptXWKcG6tRau98HIVCEw3tGwJYRLhIethp5VZYP1SONVI3UGhIgOoEEQ/s72-c/Rafale_Fighter_With_Missiles.jpg</image:loc>
+            <image:title>SCALP MK-2: Expanding India&#39;s Deep-Strike Reach</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Wed, 23 Dec 2026 03:57:46 +0000</news:publication_date>
+            <news:title>SCALP MK-2: Expanding India&#39;s Deep-Strike Reach</news:title>
+            
+            <news:keywords>SCALP MK-2, Indian Air Force, Rafale, MBDA, Atmanirbhar Bharat, Strategic Deterrence</news:keywords>
+            
+        </news:news>
+    </url>
     
     <url>
         <loc>https://neodymium.world/articles/the-pentagon-s-2026-cyber-pivot-from-shadows-to-strategic-strikes-890274.html</loc>
@@ -10557,7 +10605,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-22</lastmod>
+        <lastmod>2026-12-23</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
