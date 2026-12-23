@@ -116,6 +116,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/kyiv-s-ballistic-breakthrough-the-strategic-stakes-of-ukraine-s-fp-7-strike-055319.html</loc>
+        <lastmod>Tue, 22 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg/1280px-The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg</image:loc>
+            <image:title>Kyiv’s Ballistic Breakthrough: The Strategic Stakes of Ukraine’s FP-7 Strike</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 22 Dec 2026 16:05:25 +0000</news:publication_date>
+            <news:title>Kyiv’s Ballistic Breakthrough: The Strategic Stakes of Ukraine’s FP-7 Strike</news:title>
+            
+            <news:keywords>FP-7 Missile, Ukrainian Defense Industry, Ballistic Missiles, Standoff Deterrence, Fire Point, Defense Autonomy</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/the-pentagon-s-2026-cyber-pivot-from-shadows-to-strategic-strikes-890274.html</loc>
         <lastmod>Mon, 21 De</lastmod>
         <changefreq>never</changefreq>
@@ -159,6 +183,30 @@
             <news:title>Sabotage, Drones, and the Reckoning of European Defense</news:title>
             
             <news:keywords>European Defense, Hybrid Warfare, NATO Strategy, Critical Infrastructure, Defense Industrial Base</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/india-s-new-scorpene-subs-to-feature-indigenous-combat-brain-li-ion-power-055340.html</loc>
+        <lastmod>Mon, 21 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/INS_Kalvari_%28S21%29_at_sea.jpg/1280px-INS_Kalvari_%28S21%29_at_sea.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail</image:loc>
+            <image:title>India&#39;s New Scorpene Subs to Feature Indigenous Combat Brain &amp; Li-Ion Power</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 21 Dec 2026 02:00:23 +0000</news:publication_date>
+            <news:title>India&#39;s New Scorpene Subs to Feature Indigenous Combat Brain &amp; Li-Ion Power</news:title>
+            
+            <news:keywords>Scorpene Submarines, Atmanirbhar Bharat, DRDO, MDL, Indian Navy, Project 75</news:keywords>
             
         </news:news>
     </url>
