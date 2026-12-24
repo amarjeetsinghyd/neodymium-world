@@ -68,6 +68,30 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/bridging-india-s-trl-chasm-inside-the-tdb-s-23-firm-defense-tech-push-141789.html</loc>
+        <lastmod>Thu, 24 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://th-i.thgim.com/public/news/national/yf6zxj/article71854259.ece/alternates/LANDSCAPE_1200/iStock-650229522.jpg</image:loc>
+            <image:title>Bridging India’s TRL Chasm: Inside the TDB’s 23-Firm Defense Tech Push</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 24 Dec 2026 22:35:17 +0530</news:publication_date>
+            <news:title>Bridging India’s TRL Chasm: Inside the TDB’s 23-Firm Defense Tech Push</news:title>
+            
+            <news:keywords>Technology Development Board, Atmanirbhar Bharat, Rare Earth Magnets, Defense Tech, TRL Scaling, Neodymium</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/why-india-must-back-its-own-fighters-for-true-atmanirbharta-024480.html</loc>
         <lastmod>Wed, 23 De</lastmod>
         <changefreq>never</changefreq>
@@ -2223,6 +2247,30 @@
             <news:title>Gemini 4 Neon Enters the Defense and Intelligence Architecture</news:title>
             
             <news:keywords>Gemini 4 Neon, Military AI, Autonomous Agents, Cyber Defense, Defense Modernization</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/google-unveils-gemini-4-live-to-solve-voice-agent-latency-bottlenecks-141766.html</loc>
+        <lastmod>Wed, 18 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>Google Unveils Gemini 4 Live to Solve Voice Agent Latency Bottlenecks</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Wed, 18 Nov 2026 21:35:43 +0000</news:publication_date>
+            <news:title>Google Unveils Gemini 4 Live to Solve Voice Agent Latency Bottlenecks</news:title>
+            
+            <news:keywords>Gemini 4 Live, Google AI Studio, Real-Time Voice AI, Speech Translation, Multimodal AI</news:keywords>
             
         </news:news>
     </url>
