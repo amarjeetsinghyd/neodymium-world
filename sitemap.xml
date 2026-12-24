@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-23</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-23</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -135,6 +135,30 @@
             <news:title>Kyiv’s Ballistic Breakthrough: The Strategic Stakes of Ukraine’s FP-7 Strike</news:title>
             
             <news:keywords>FP-7 Missile, Ukrainian Defense Industry, Ballistic Missiles, Standoff Deterrence, Fire Point, Defense Autonomy</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/google-deepmind-deploys-real-time-oversight-for-autonomous-agents-110781.html</loc>
+        <lastmod>Tue, 22 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo</image:loc>
+            <image:title>Google DeepMind Deploys Real-Time Oversight for Autonomous Agents</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 22 Dec 2026 14:02:46 +0000</news:publication_date>
+            <news:title>Google DeepMind Deploys Real-Time Oversight for Autonomous Agents</news:title>
+            
+            <news:keywords>Google DeepMind, AI Safety, Autonomous Agents, Defense Tech, Cyber &amp; EW</news:keywords>
             
         </news:news>
     </url>
@@ -1743,6 +1767,30 @@
             <news:title>Iran War Drives India and China to Record Russian Oil Imports</news:title>
             
             <news:keywords>Russian Oil, India Energy Strategy, China Energy Security, Iran War, Global Oil Markets</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/cracking-the-molecular-code-mass-spec-skills-hits-google-antigravity-110797.html</loc>
+        <lastmod>Tue, 24 No</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo</image:loc>
+            <image:title>Cracking the Molecular Code: Mass Spec Skills Hits Google Antigravity</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 24 Nov 2026 13:07:53 +0000</news:publication_date>
+            <news:title>Cracking the Molecular Code: Mass Spec Skills Hits Google Antigravity</news:title>
+            
+            <news:keywords>Mass Spectrometry, Google Antigravity, Chemical Intelligence, Tandem Mass Spec, Defense R&amp;D</news:keywords>
             
         </news:news>
     </url>
@@ -10653,7 +10701,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-23</lastmod>
+        <lastmod>2026-12-24</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
