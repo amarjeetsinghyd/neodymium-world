@@ -22,5 +22,79 @@
     <!-- Self-referencing atom:link is required by RSS validators -->
     <atom:link href="https://neodymium.world/rss.xml" rel="self" type="application/rss+xml" />
     
+    <item>
+      <title>Bridging India’s TRL Chasm: Inside the TDB’s 23-Firm Defense Tech Push</title>
+      <link>https://neodymium.world/articles/bridging-india-s-trl-chasm-inside-the-tdb-s-23-firm-defense-tech-push-141789.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/bridging-india-s-trl-chasm-inside-the-tdb-s-23-firm-defense-tech-push-141789.html</guid>
+      <pubDate>Thu, 24 Dec 2026 22:35:17 +0530</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        India&#39;s Technology Development Board just greenlit 23 firms spanning rare-earth magnets, AI, and quantum tech. Backed by the ₹1-lakh-crore RDI fund, can this push finally bridge the Valley of Death in Indian defense manufacturing? Read our exclusive analysis.
+        
+        [SPLIT]
+        ⚡ Funding is channeled from the ₹1-lakh-crore RDI fund through long-term loans at a 4% interest rate, with equity conversion options.
+        [SPLIT]
+        ⚡ The explicit strategic mandate is to bridge the &#39;Valley of Death&#39; by pushing domestic technologies from TRL-4 to commercial TRL-9 readiness.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/bridging-india-s-trl-chasm-inside-the-tdb-s-23-firm-defense-tech-push-141789.html
+      ]]></description>
+      
+      <category>Technology Development Board</category>
+      
+      <category>Atmanirbhar Bharat</category>
+      
+      <category>Rare Earth Magnets</category>
+      
+      <category>Defense Tech</category>
+      
+      <category>TRL Scaling</category>
+      
+      <category>Neodymium</category>
+      
+      
+      <enclosure url="https://th-i.thgim.com/public/news/national/yf6zxj/article71854259.ece/alternates/LANDSCAPE_1200/iStock-650229522.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://th-i.thgim.com/public/news/national/yf6zxj/article71854259.ece/alternates/LANDSCAPE_1200/iStock-650229522.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://th-i.thgim.com/public/news/national/yf6zxj/article71854259.ece/alternates/LANDSCAPE_1200/iStock-650229522.jpg" />
+      
+    </item>
+    
+    <item>
+      <title>Pentagon Overhauls Cyber Strategy, Enlisting Private Sector for Ops</title>
+      <link>https://neodymium.world/articles/pentagon-overhauls-cyber-strategy-enlisting-private-sector-for-ops-197730.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/pentagon-overhauls-cyber-strategy-enlisting-private-sector-for-ops-197730.html</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 -0500</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        The Pentagon is officially outsourcing parts of its cyber warfare operations to private firms. Read the breakdown of the new strategy, CYBERCOM 2.0, and the shift toward AI-driven speed.
+        
+        [SPLIT]
+        ⚡ The strategy prioritizes long-term strategic campaigning over reactive, tactical outputs, addressing systemic vulnerabilities highlighted by the proliferation of AI tools.
+        [SPLIT]
+        ⚡ CYBERCOM 2.0 forms the core initiative to overhaul digital workforce recruitment, talent management, and advanced skill-based incentive pay.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/pentagon-overhauls-cyber-strategy-enlisting-private-sector-for-ops-197730.html
+      ]]></description>
+      
+      <category>Pentagon Cyber Strategy</category>
+      
+      <category>Cyber Effects as a Service</category>
+      
+      <category>CYBERCOM 2.0</category>
+      
+      <category>Defense Tech</category>
+      
+      <category>AI Cyber Warfare</category>
+      
+      
+      <enclosure url="https://cdn.defenseone.com/media/img/cd/2026/12/24/9745700/thumb.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://cdn.defenseone.com/media/img/cd/2026/12/24/9745700/thumb.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://cdn.defenseone.com/media/img/cd/2026/12/24/9745700/thumb.jpg" />
+      
+    </item>
+    
   </channel>
 </rss>

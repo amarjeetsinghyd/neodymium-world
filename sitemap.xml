@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-24</lastmod>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-24</lastmod>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -87,6 +87,54 @@
             <news:title>Bridging India’s TRL Chasm: Inside the TDB’s 23-Firm Defense Tech Push</news:title>
             
             <news:keywords>Technology Development Board, Atmanirbhar Bharat, Rare Earth Magnets, Defense Tech, TRL Scaling, Neodymium</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/pentagon-overhauls-cyber-strategy-enlisting-private-sector-for-ops-197730.html</loc>
+        <lastmod>Thu, 24 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://cdn.defenseone.com/media/img/cd/2026/12/24/9745700/thumb.jpg</image:loc>
+            <image:title>Pentagon Overhauls Cyber Strategy, Enlisting Private Sector for Ops</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 24 Dec 2026 10:00:00 -0500</news:publication_date>
+            <news:title>Pentagon Overhauls Cyber Strategy, Enlisting Private Sector for Ops</news:title>
+            
+            <news:keywords>Pentagon Cyber Strategy, Cyber Effects as a Service, CYBERCOM 2.0, Defense Tech, AI Cyber Warfare</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/pentagon-s-new-counter-drone-doctrine-confronts-brutal-battlefield-realities-197746.html</loc>
+        <lastmod>Wed, 23 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://cdn.defenseone.com/media/img/cd/2026/12/23/GettyImages_2239940591/thumb.jpg</image:loc>
+            <image:title>Pentagon&#39;s New Counter-Drone Doctrine Confronts Brutal Battlefield Realities</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Wed, 23 Dec 2026 13:19:09 -0500</news:publication_date>
+            <news:title>Pentagon&#39;s New Counter-Drone Doctrine Confronts Brutal Battlefield Realities</news:title>
+            
+            <news:keywords>Counter-Drone, C-sUAS, Joint Interagency Task Force 401, Pentagon Doctrine, Drone Warfare</news:keywords>
             
         </news:news>
     </url>
@@ -10749,7 +10797,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-24</lastmod>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
