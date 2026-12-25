@@ -116,6 +116,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/the-starlink-choke-point-commercial-satellites-and-frontline-warfare-227412.html</loc>
+        <lastmod>Wed, 23 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/08/635575232590175335-494548555jpg.jpg</image:loc>
+            <image:title>The Starlink Choke Point: Commercial Satellites and Frontline Warfare</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Wed, 23 Dec 2026 19:12:10 +0000</news:publication_date>
+            <news:title>The Starlink Choke Point: Commercial Satellites and Frontline Warfare</news:title>
+            
+            <news:keywords>Starlink Ukraine, SpaceX Starshield, Military Satellite Communications, Commercial Defense Tech, Drone Warfare</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/pentagon-s-new-counter-drone-doctrine-confronts-brutal-battlefield-realities-197746.html</loc>
         <lastmod>Wed, 23 De</lastmod>
         <changefreq>never</changefreq>
@@ -207,6 +231,30 @@
             <news:title>Kyiv’s Ballistic Breakthrough: The Strategic Stakes of Ukraine’s FP-7 Strike</news:title>
             
             <news:keywords>FP-7 Missile, Ukrainian Defense Industry, Ballistic Missiles, Standoff Deterrence, Fire Point, Defense Autonomy</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/the-capitol-compromise-and-the-drone-factory-pivot-227443.html</loc>
+        <lastmod>Tue, 22 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/DNW-851-FULL-SHOW-THUMB.png</image:loc>
+            <image:title>The Capitol Compromise and the Drone Factory Pivot</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 22 Dec 2026 14:42:00 +0000</news:publication_date>
+            <news:title>The Capitol Compromise and the Drone Factory Pivot</news:title>
+            
+            <news:keywords>Veterans Policy, Pentagon Drones, Defense Modernization, US Congress, Autonomous Systems</news:keywords>
             
         </news:news>
     </url>
