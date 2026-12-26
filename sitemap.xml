@@ -68,6 +68,54 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/india-s-heauv-trials-mark-a-sea-change-in-undersea-warfare-310406.html</loc>
+        <lastmod>Fri, 25 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>India&#39;s HEAUV Trials Mark a Sea Change in Undersea Warfare</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 25 Dec 2026 12:10:52 +0000</news:publication_date>
+            <news:title>India&#39;s HEAUV Trials Mark a Sea Change in Undersea Warfare</news:title>
+            
+            <news:keywords>HEAUV, DRDO, Autonomous Underwater Vehicle, Atmanirbhar Bharat, Indo-Pacific Subsea Warfare, Indian Navy</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/bharat-forge-consortium-set-to-secure-landmark-amca-prototype-deal-310428.html</loc>
+        <lastmod>Fri, 25 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/AMCA_model_displayed_during_Aero_India_2021.jpg/1280px-AMCA_model_displayed_during_Aero_India_2021.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail</image:loc>
+            <image:title>Bharat Forge Consortium Set to Secure Landmark AMCA Prototype Deal</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Fri, 25 Dec 2026 08:23:00 +0000</news:publication_date>
+            <news:title>Bharat Forge Consortium Set to Secure Landmark AMCA Prototype Deal</news:title>
+            
+            <news:keywords>AMCA, Bharat Forge, Atmanirbhar Bharat, 5th Generation Fighter, DRDO, ADA</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/bridging-india-s-trl-chasm-inside-the-tdb-s-23-firm-defense-tech-push-141789.html</loc>
         <lastmod>Thu, 24 De</lastmod>
         <changefreq>never</changefreq>
