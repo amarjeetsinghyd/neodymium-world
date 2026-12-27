@@ -68,6 +68,54 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/akash-fires-four-destroys-four-india-s-air-defence-milestone-397048.html</loc>
+        <lastmod>Sun, 27 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ2FCH8Y9_f1tnXN8_ltnDdkmO0Jn2FDaDg3JulZl0y49Eb6Lx-s-chgr0rn8qlJpVkBcnt_ynP0foHCepNurSzIxK7Bi4jgoxG7vxEuyXugWlqeFEl9qV21f8lqpxacYQo1T-h5aQccDrZmP7P8PBWJKbMF2hDIyaa3dWV03IvtJHmZoGQ6YFsgkHoqY/s72-c/Akash_Air_Defence_Missile_Destroying_Drone.jpg</image:loc>
+            <image:title>Akash Fires Four, Destroys Four: India&#39;s Air Defence Milestone</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Sun, 27 Dec 2026 10:30:00 +0000</news:publication_date>
+            <news:title>Akash Fires Four, Destroys Four: India&#39;s Air Defence Milestone</news:title>
+            
+            <news:keywords>Akash Missile System, Exercise Astrashakti, Atmanirbhar Bharat, Air Defence, DRDO</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/india-s-quantum-leap-qpiai-unveils-kaveri-chip-for-strategic-sovereignty-397118.html</loc>
+        <lastmod>Sun, 27 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG5F6WZDgmVhRRPqKe_OHTlch-XbmZCoqVvm8JIZ5HwFI48lFm4uoTEoBeQDHYAAxdX2Vsl9hWufrKhlfcB8k288uZW1D1IKudMQI9_g1mJNtrhf0hkbpVvUalQo70mrO5QkF_gjrGtdP_qZqz7JRwJWDuvIbSWHw8kk2IyexEGlLlqOng29ZfA1EDIvE/s72-c/QpiAI_Quantum_Computer_MindGrove_IoT_Chip.jpg</image:loc>
+            <image:title>India&#39;s Quantum Leap: QpiAI Unveils Kaveri Chip for Strategic Sovereignty</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Sun, 27 Dec 2026 10:29:00 +0000</news:publication_date>
+            <news:title>India&#39;s Quantum Leap: QpiAI Unveils Kaveri Chip for Strategic Sovereignty</news:title>
+            
+            <news:keywords>Quantum Computing, QpiAI, Kaveri Processor, National Quantum Mission, Defense Tech, Atmanirbhar Bharat</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/india-s-heauv-trials-mark-a-sea-change-in-undersea-warfare-310406.html</loc>
         <lastmod>Fri, 25 De</lastmod>
         <changefreq>never</changefreq>
