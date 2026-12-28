@@ -23,6 +23,78 @@
     <atom:link href="https://neodymium.world/rss_archive.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>The 2027 Orbit Pivot: Commercial Stations and Cislunar High-Stakes</title>
+      <link>https://neodymium.world/articles/the-2027-orbit-pivot-commercial-stations-and-cislunar-high-stakes-501280.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-2027-orbit-pivot-commercial-stations-and-cislunar-high-stakes-501280.html</guid>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Seventy years after Sputnik, 2027 is setting up to be the ultimate proof-of-concept year for commercial space stations, lunar rendezvous dress rehearsals, and orbital data centers. Read the full strategic breakdown.
+        
+        [SPLIT]
+        ⚡ NASA&#39;s Artemis III mission will act as a crucial Earth-orbit dress rehearsal, testing rendezvous and docking procedures with unproven commercial landers.
+        [SPLIT]
+        ⚡ SpaceX&#39;s Starship is nearing operational readiness following historic double-catch recoveries of both the upper stage and Super Heavy booster.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-2027-orbit-pivot-commercial-stations-and-cislunar-high-stakes-501280.html
+      ]]></description>
+      
+      <category>Commercial Space Stations</category>
+      
+      <category>Artemis III</category>
+      
+      <category>SpaceX Starship</category>
+      
+      <category>Orbital Data Centers</category>
+      
+      <category>Cislunar Logistics</category>
+      
+      
+      <enclosure url="https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840" length="0" type="image/jpeg" />
+      <media:content url="https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840" />
+      
+    </item>
+    
+    <item>
+      <title>The 222-Nanometer Gamble: Can Far-UVC Safeguard Indoor Air?</title>
+      <link>https://neodymium.world/articles/the-222-nanometer-gamble-can-far-uvc-safeguard-indoor-air-501265.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-222-nanometer-gamble-can-far-uvc-safeguard-indoor-air-501265.html</guid>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        As biosecurity firms race to commercialize 222-nanometer far-UVC lamps for continuous indoor pathogen neutralization, scientists debate whether real-world efficacy and safety data are truly ready for prime time. Read the full analysis.
+        
+        [SPLIT]
+        ⚡ Field trials reveal mixed efficacy, with variable viral inactivation rates heavily dependent on room-specific airflow, ventilation, and pathogen dosage requirements.
+        [SPLIT]
+        ⚡ Commercialization is accelerating via biosecurity startups offering development kits and whole-room units, despite limited independent long-term safety data in occupied spaces.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-222-nanometer-gamble-can-far-uvc-safeguard-indoor-air-501265.html
+      ]]></description>
+      
+      <category>Far-UVC</category>
+      
+      <category>Biosecurity</category>
+      
+      <category>Air Disinfection</category>
+      
+      <category>Pathogen Defense</category>
+      
+      <category>Ultraviolet Technology</category>
+      
+      
+      <enclosure url="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" length="0" type="image/jpeg" />
+      <media:content url="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" />
+      
+    </item>
+    
+    <item>
       <title>Akash Fires Four, Destroys Four: India&#39;s Air Defence Milestone</title>
       <link>https://neodymium.world/articles/akash-fires-four-destroys-four-india-s-air-defence-milestone-397048.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/akash-fires-four-destroys-four-india-s-air-defence-milestone-397048.html</guid>
@@ -865,80 +937,6 @@
       <enclosure url="https://th-i.thgim.com/public/incoming/3nc2cw/article71834395.ece/alternates/LANDSCAPE_1200/vbk-social%20media%20children%20india-iStock-1395154390.jpg" length="0" type="image/jpeg" />
       <media:content url="https://th-i.thgim.com/public/incoming/3nc2cw/article71834395.ece/alternates/LANDSCAPE_1200/vbk-social%20media%20children%20india-iStock-1395154390.jpg" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://th-i.thgim.com/public/incoming/3nc2cw/article71834395.ece/alternates/LANDSCAPE_1200/vbk-social%20media%20children%20india-iStock-1395154390.jpg" />
-      
-    </item>
-    
-    <item>
-      <title>Gemini Helium’s Agentic Shift: Dual-Use AI and the Race for Edge C4ISR Superiority</title>
-      <link>https://neodymium.world/articles/gemini-helium-s-agentic-shift-dual-use-ai-and-the-race-for-edge-c4isr-superiorit-760711.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/gemini-helium-s-agentic-shift-dual-use-ai-and-the-race-for-edge-c4isr-superiorit-760711.html</guid>
-      <pubDate>Sat, 19 Dec 2026 12:13:52 +0530</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        Google&#39;s Gemini Helium drops token output by 40% while doubling execution speed—shifting the economics of high-frequency AI. Here is why low-latency, multi-agent workflows matter for sovereign defense intelligence and C4ISR.
-        
-        [SPLIT]
-        ⚡ The model outperforms rivals including GPT-6.1 Terra and Claude Sonnet 5.5 across key benchmarks, validating lightweight multi-agent architectures.
-        [SPLIT]
-        ⚡ High-throughput tool calling enables real-time sensor fusion and automated threat processing across contested military domains.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/gemini-helium-s-agentic-shift-dual-use-ai-and-the-race-for-edge-c4isr-superiorit-760711.html
-      ]]></description>
-      
-      <category>Gemini Helium</category>
-      
-      <category>Military AI</category>
-      
-      <category>C4ISR</category>
-      
-      <category>Atmanirbhar Bharat</category>
-      
-      <category>Dual-Use Tech</category>
-      
-      <category>Agentic AI</category>
-      
-      
-      <enclosure url="https://th-i.thgim.com/public/incoming/xybpwq/article71834243.ece/alternates/LANDSCAPE_1200/2026-09-08T110013Z_1855003550_RC28HEA1K0MI_RTRMADP_3_EU-ALPHABET-ANTITRUST-EXCLUSIVE.JPG" length="0" type="image/jpeg" />
-      <media:content url="https://th-i.thgim.com/public/incoming/xybpwq/article71834243.ece/alternates/LANDSCAPE_1200/2026-09-08T110013Z_1855003550_RC28HEA1K0MI_RTRMADP_3_EU-ALPHABET-ANTITRUST-EXCLUSIVE.JPG" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://th-i.thgim.com/public/incoming/xybpwq/article71834243.ece/alternates/LANDSCAPE_1200/2026-09-08T110013Z_1855003550_RC28HEA1K0MI_RTRMADP_3_EU-ALPHABET-ANTITRUST-EXCLUSIVE.JPG" />
-      
-    </item>
-    
-    <item>
-      <title>L3Harris Breaks Ground on $1B Campus as Pentagon Awaits NDAA</title>
-      <link>https://neodymium.world/articles/l3harris-breaks-ground-on-1b-campus-as-pentagon-awaits-ndaa-852880.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/l3harris-breaks-ground-on-1b-campus-as-pentagon-awaits-ndaa-852880.html</guid>
-      <pubDate>Sat, 19 Dec 2026 02:14:00 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        L3Harris just broke ground on a massive $1 billion solid rocket motor campus in Virginia designed to churn out a Javelin motor every 14 minutes. But with the FY27 NDAA stalled in Congress, is private capital moving faster than Capitol Hill?
-        
-        [SPLIT]
-        ⚡ The new Javelin propulsion facility aims to cut motor production time by 50%, producing a finished unit every 14 minutes once fully operational in 2027.
-        [SPLIT]
-        ⚡ Congressional deadlock over the fiscal 2027 NDAA threatens critical multiyear procurement contracts required to sustain private defense investments.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/l3harris-breaks-ground-on-1b-campus-as-pentagon-awaits-ndaa-852880.html
-      ]]></description>
-      
-      <category>L3Harris</category>
-      
-      <category>Solid Rocket Motors</category>
-      
-      <category>NDAA 2027</category>
-      
-      <category>Defense Industrial Base</category>
-      
-      <category>Javelin Missile</category>
-      
-      
-      <enclosure url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg" />
       
     </item>
     

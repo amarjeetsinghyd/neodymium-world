@@ -68,6 +68,54 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/the-2027-orbit-pivot-commercial-stations-and-cislunar-high-stakes-501280.html</loc>
+        <lastmod>Mon, 28 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840</image:loc>
+            <image:title>The 2027 Orbit Pivot: Commercial Stations and Cislunar High-Stakes</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 28 Dec 2026 10:00:00 +0000</news:publication_date>
+            <news:title>The 2027 Orbit Pivot: Commercial Stations and Cislunar High-Stakes</news:title>
+            
+            <news:keywords>Commercial Space Stations, Artemis III, SpaceX Starship, Orbital Data Centers, Cislunar Logistics</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/the-222-nanometer-gamble-can-far-uvc-safeguard-indoor-air-501265.html</loc>
+        <lastmod>Mon, 28 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>The 222-Nanometer Gamble: Can Far-UVC Safeguard Indoor Air?</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 28 Dec 2026 10:00:00 +0000</news:publication_date>
+            <news:title>The 222-Nanometer Gamble: Can Far-UVC Safeguard Indoor Air?</news:title>
+            
+            <news:keywords>Far-UVC, Biosecurity, Air Disinfection, Pathogen Defense, Ultraviolet Technology</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/akash-fires-four-destroys-four-india-s-air-defence-milestone-397048.html</loc>
         <lastmod>Sun, 27 De</lastmod>
         <changefreq>never</changefreq>
