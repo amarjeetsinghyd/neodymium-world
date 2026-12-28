@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -332,6 +332,30 @@
     </url>
     
     <url>
+        <loc>https://neodymium.world/articles/turin-startup-opens-20m-factory-to-scale-european-satellite-manufacturing-462283.html</loc>
+        <lastmod>Tue, 22 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&amp;ssl=1</image:loc>
+            <image:title>Turin Startup Opens €20M Factory to Scale European Satellite Manufacturing</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 22 Dec 2026 17:24:28 +0000</news:publication_date>
+            <news:title>Turin Startup Opens €20M Factory to Scale European Satellite Manufacturing</news:title>
+            
+            <news:keywords>Space Industries, Satellite Manufacturing, Stellar HUB, European Space Base, Comat SpA</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/kyiv-s-ballistic-breakthrough-the-strategic-stakes-of-ukraine-s-fp-7-strike-055319.html</loc>
         <lastmod>Tue, 22 De</lastmod>
         <changefreq>never</changefreq>
@@ -375,6 +399,30 @@
             <news:title>White House Directs Federal Agencies to Enforce Existing Laws on AI</news:title>
             
             <news:keywords>Artificial Intelligence, White House Policy, Federal Regulations, Cybersecurity, National Security</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/airbus-sparkwing-clears-geo-milestone-for-swissto12-hummingsat-462297.html</loc>
+        <lastmod>Tue, 22 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&amp;ssl=1</image:loc>
+            <image:title>Airbus Sparkwing Clears GEO Milestone for SWISSto12 HummingSat</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 22 Dec 2026 15:00:00 +0000</news:publication_date>
+            <news:title>Airbus Sparkwing Clears GEO Milestone for SWISSto12 HummingSat</news:title>
+            
+            <news:keywords>Sparkwing, Airbus Netherlands, SWISSto12, HummingSat, Geostationary Orbit, Commercial Off-The-Shelf</news:keywords>
             
         </news:news>
     </url>
@@ -11037,7 +11085,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-27</lastmod>
+        <lastmod>2026-12-28</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
