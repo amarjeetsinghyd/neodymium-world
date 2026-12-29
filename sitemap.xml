@@ -68,6 +68,54 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/astra-mk-2-nears-final-trials-in-march-2027-as-india-targets-250-km-air-to-air-m-578297.html</loc>
+        <lastmod>Tue, 29 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuFRFlnvfmyXJlpRlPa0pzY2vvBDktjkkH9632OdYcUhiqVN32qQSXG2r8GYJg3qCCVCTVwQwkzVZ6LR_BClM1pTn6oSc0ZNubOCQ38VZp9ozAawxnhBj-rJ_OTyo5cgjBNS6Ba1qEyUWrpxV2rCeEOm9dEHi_q_L9cP4l5CokCoH2K5OfiTu2i2gyYPA/s72-c/ASTRA_MK-3_Gandiva.jpg</image:loc>
+            <image:title>ASTRA MK-2 Nears Final Trials In March 2027 As India Targets 250-Km Air-To-Air Missile Capability</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 29 Dec 2026 15:30:00 +0000</news:publication_date>
+            <news:title>ASTRA MK-2 Nears Final Trials In March 2027 As India Targets 250-Km Air-To-Air Missile Capability</news:title>
+            
+            <news:keywords>ASTRA MK-2, DRDO, BVRAAM, Indian Air Force, Atmanirbhar Bharat</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/india-eyes-three-more-french-scorpene-submarines-as-german-led-project-75i-stall-578420.html</loc>
+        <lastmod>Tue, 29 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUqar81ru2V-xd7rrM-2PmC8OnqgDt1iINYChAbGPDjAsfPboqOzg5YNcUVMQ9hH03eKsTzKFdVcrSVEnAw_QzMlAkesIxHDVhi8HT4Wm68o8NwLmF772tlP5SjA1acrU0cUF852v37zEFwSd0aMf15KPODvW9aO7469C2UGXxlTvNuBuFnllXYFuL_Ds/s72-c/DCNS_Scorpene_SSK_06.jpg</image:loc>
+            <image:title>India Eyes Three More French Scorpene Submarines As German-Led Project-75I Stalls</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 29 Dec 2026 15:29:00 +0000</news:publication_date>
+            <news:title>India Eyes Three More French Scorpene Submarines As German-Led Project-75I Stalls</news:title>
+            
+            <news:keywords>Scorpene Submarines, Project-75I, Indian Navy, Atmanirbhar Bharat, Mazagon Dock</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/reliance-rolls-royce-jv-signals-high-stakes-shift-in-india-s-fighter-engine-race-545855.html</loc>
         <lastmod>Mon, 28 De</lastmod>
         <changefreq>never</changefreq>
