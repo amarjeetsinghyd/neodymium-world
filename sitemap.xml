@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-28</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-28</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -66,6 +66,30 @@
         <priority>0.4</priority>
     </url>
     <!-- Article pages with Google News sitemap extension -->
+    
+    <url>
+        <loc>https://neodymium.world/articles/reliance-rolls-royce-jv-signals-high-stakes-shift-in-india-s-fighter-engine-race-545855.html</loc>
+        <lastmod>Mon, 28 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/AMCA_model_displayed_during_Aero_India_2021.jpg/1280px-AMCA_model_displayed_during_Aero_India_2021.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail</image:loc>
+            <image:title>Reliance-Rolls-Royce JV Signals High-Stakes Shift in India’s Fighter Engine Race</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Mon, 28 Dec 2026 15:48:29 +0000</news:publication_date>
+            <news:title>Reliance-Rolls-Royce JV Signals High-Stakes Shift in India’s Fighter Engine Race</news:title>
+            
+            <news:keywords>AMCA Fighter Jet, Rolls-Royce, Reliance Defence, GTRE, Atmanirbhar Bharat, Military Aero Engines</news:keywords>
+            
+        </news:news>
+    </url>
     
     <url>
         <loc>https://neodymium.world/articles/the-2027-orbit-pivot-commercial-stations-and-cislunar-high-stakes-501280.html</loc>
@@ -231,6 +255,30 @@
             <news:title>Bridging India’s TRL Chasm: Inside the TDB’s 23-Firm Defense Tech Push</news:title>
             
             <news:keywords>Technology Development Board, Atmanirbhar Bharat, Rare Earth Magnets, Defense Tech, TRL Scaling, Neodymium</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/adani-defence-scales-up-indigenous-arsenal-with-prahar-lmgs-and-prachand-fuselag-546013.html</loc>
+        <lastmod>Thu, 24 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
+            <image:title>Adani Defence Scales Up Indigenous Arsenal with Prahar LMGs and Prachand Fuselages</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Thu, 24 Dec 2026 13:20:31 +0000</news:publication_date>
+            <news:title>Adani Defence Scales Up Indigenous Arsenal with Prahar LMGs and Prachand Fuselages</news:title>
+            
+            <news:keywords>Atmanirbhar Bharat, Adani Defence, Prahar LMG, DRDO, Prachand LCH, Indian Military Industrial Complex</news:keywords>
             
         </news:news>
     </url>
@@ -11133,7 +11181,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-28</lastmod>
+        <lastmod>2026-12-29</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         
