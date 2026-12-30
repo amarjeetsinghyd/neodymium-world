@@ -5,14 +5,14 @@
     <!-- Homepage -->
     <url>
         <loc>https://neodymium.world/</loc>
-        <lastmod>2026-12-29</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
     <!-- Archive -->
     <url>
         <loc>https://neodymium.world/archive.html</loc>
-        <lastmod>2026-12-29</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -68,6 +68,30 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/the-2027-scale-up-for-army-next-gen-c2-630625.html</loc>
+        <lastmod>Tue, 29 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg</image:loc>
+            <image:title>The 2027 Scale-Up for Army Next-Gen C2</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 29 Dec 2026 20:00:00 +0000</news:publication_date>
+            <news:title>The 2027 Scale-Up for Army Next-Gen C2</news:title>
+            
+            <news:keywords>Next Generation C2, US Army Modernization, I Corps Pacific, Lockheed Martin OTA, Defense Tech 2027</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/astra-mk-2-nears-final-trials-in-march-2027-as-india-targets-250-km-air-to-air-m-578297.html</loc>
         <lastmod>Tue, 29 De</lastmod>
         <changefreq>never</changefreq>
@@ -111,6 +135,30 @@
             <news:title>India Eyes Three More French Scorpene Submarines As German-Led Project-75I Stalls</news:title>
             
             <news:keywords>Scorpene Submarines, Project-75I, Indian Navy, Atmanirbhar Bharat, Mazagon Dock</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/the-navy-s-2027-unmanned-inflection-point-630713.html</loc>
+        <lastmod>Tue, 29 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/SeahawkMUSV-scaled-e1780512841630-1024x577.jpg</image:loc>
+            <image:title>The Navy&#39;s 2027 Unmanned Inflection Point</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 29 Dec 2026 14:00:00 +0000</news:publication_date>
+            <news:title>The Navy&#39;s 2027 Unmanned Inflection Point</news:title>
+            
+            <news:keywords>US Navy, MUSV, Unmanned Surface Vessels, Naval Warfare, Defense Procurement, Autonomous Systems</news:keywords>
             
         </news:news>
     </url>
@@ -11229,7 +11277,7 @@
     
     <url>
         <loc>https://neodymium.world/articles/gemini-enterprise-from-pilot-to-production-playbook-575430.html</loc>
-        <lastmod>2026-12-29</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <changefreq>never</changefreq>
         <priority>0.8</priority>
         

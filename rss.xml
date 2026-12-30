@@ -23,6 +23,42 @@
     <atom:link href="https://neodymium.world/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>The 2027 Scale-Up for Army Next-Gen C2</title>
+      <link>https://neodymium.world/articles/the-2027-scale-up-for-army-next-gen-c2-630625.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-2027-scale-up-for-army-next-gen-c2-630625.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:00:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        After experimental division trials in 2026, the US Army is scaling its Next Generation Command and Control (NGC2) architecture to corps-level operations in the Pacific by 2027.
+        
+        [SPLIT]
+        ⚡ Lockheed Martin holds an OTA worth up to $90 million to serve as deployment manager overseeing the scaling of the full NGC2 stack.
+        [SPLIT]
+        ⚡ The initiative heavily prioritizes &#39;C2 Now,&#39; divesting legacy hardware in favor of commercial off-the-shelf tech and modern software layers.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-2027-scale-up-for-army-next-gen-c2-630625.html
+      ]]></description>
+      
+      <category>Next Generation C2</category>
+      
+      <category>US Army Modernization</category>
+      
+      <category>I Corps Pacific</category>
+      
+      <category>Lockheed Martin OTA</category>
+      
+      <category>Defense Tech 2027</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg" />
+      
+    </item>
+    
+    <item>
       <title>ASTRA MK-2 Nears Final Trials In March 2027 As India Targets 250-Km Air-To-Air Missile Capability</title>
       <link>https://neodymium.world/articles/astra-mk-2-nears-final-trials-in-march-2027-as-india-targets-250-km-air-to-air-m-578297.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/astra-mk-2-nears-final-trials-in-march-2027-as-india-targets-250-km-air-to-air-m-578297.html</guid>
@@ -55,42 +91,6 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuFRFlnvfmyXJlpRlPa0pzY2vvBDktjkkH9632OdYcUhiqVN32qQSXG2r8GYJg3qCCVCTVwQwkzVZ6LR_BClM1pTn6oSc0ZNubOCQ38VZp9ozAawxnhBj-rJ_OTyo5cgjBNS6Ba1qEyUWrpxV2rCeEOm9dEHi_q_L9cP4l5CokCoH2K5OfiTu2i2gyYPA/s72-c/ASTRA_MK-3_Gandiva.jpg" length="0" type="image/jpeg" />
       <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuFRFlnvfmyXJlpRlPa0pzY2vvBDktjkkH9632OdYcUhiqVN32qQSXG2r8GYJg3qCCVCTVwQwkzVZ6LR_BClM1pTn6oSc0ZNubOCQ38VZp9ozAawxnhBj-rJ_OTyo5cgjBNS6Ba1qEyUWrpxV2rCeEOm9dEHi_q_L9cP4l5CokCoH2K5OfiTu2i2gyYPA/s72-c/ASTRA_MK-3_Gandiva.jpg" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuFRFlnvfmyXJlpRlPa0pzY2vvBDktjkkH9632OdYcUhiqVN32qQSXG2r8GYJg3qCCVCTVwQwkzVZ6LR_BClM1pTn6oSc0ZNubOCQ38VZp9ozAawxnhBj-rJ_OTyo5cgjBNS6Ba1qEyUWrpxV2rCeEOm9dEHi_q_L9cP4l5CokCoH2K5OfiTu2i2gyYPA/s72-c/ASTRA_MK-3_Gandiva.jpg" />
-      
-    </item>
-    
-    <item>
-      <title>India Eyes Three More French Scorpene Submarines As German-Led Project-75I Stalls</title>
-      <link>https://neodymium.world/articles/india-eyes-three-more-french-scorpene-submarines-as-german-led-project-75i-stall-578420.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/india-eyes-three-more-french-scorpene-submarines-as-german-led-project-75i-stall-578420.html</guid>
-      <pubDate>Tue, 29 Dec 2026 15:29:00 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        With Project-75I stalled, New Delhi is eyeing three more French Scorpene submarines in a ₹35,000 crore deal to plug critical undersea capability gaps.
-        
-        [SPLIT]
-        ⚡ Persistent delays in the German-backed Project-75I program have forced New Delhi to seek pragmatic bridge solutions.
-        [SPLIT]
-        ⚡ The follow-on order leverages existing production lines at Mazagon Dock Shipbuilders, ensuring high domestic value addition.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/india-eyes-three-more-french-scorpene-submarines-as-german-led-project-75i-stall-578420.html
-      ]]></description>
-      
-      <category>Scorpene Submarines</category>
-      
-      <category>Project-75I</category>
-      
-      <category>Indian Navy</category>
-      
-      <category>Atmanirbhar Bharat</category>
-      
-      <category>Mazagon Dock</category>
-      
-      
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUqar81ru2V-xd7rrM-2PmC8OnqgDt1iINYChAbGPDjAsfPboqOzg5YNcUVMQ9hH03eKsTzKFdVcrSVEnAw_QzMlAkesIxHDVhi8HT4Wm68o8NwLmF772tlP5SjA1acrU0cUF852v37zEFwSd0aMf15KPODvW9aO7469C2UGXxlTvNuBuFnllXYFuL_Ds/s72-c/DCNS_Scorpene_SSK_06.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUqar81ru2V-xd7rrM-2PmC8OnqgDt1iINYChAbGPDjAsfPboqOzg5YNcUVMQ9hH03eKsTzKFdVcrSVEnAw_QzMlAkesIxHDVhi8HT4Wm68o8NwLmF772tlP5SjA1acrU0cUF852v37zEFwSd0aMf15KPODvW9aO7469C2UGXxlTvNuBuFnllXYFuL_Ds/s72-c/DCNS_Scorpene_SSK_06.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUqar81ru2V-xd7rrM-2PmC8OnqgDt1iINYChAbGPDjAsfPboqOzg5YNcUVMQ9hH03eKsTzKFdVcrSVEnAw_QzMlAkesIxHDVhi8HT4Wm68o8NwLmF772tlP5SjA1acrU0cUF852v37zEFwSd0aMf15KPODvW9aO7469C2UGXxlTvNuBuFnllXYFuL_Ds/s72-c/DCNS_Scorpene_SSK_06.jpg" />
       
     </item>
     
