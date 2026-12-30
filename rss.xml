@@ -23,74 +23,76 @@
     <atom:link href="https://neodymium.world/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>The 2027 Scale-Up for Army Next-Gen C2</title>
-      <link>https://neodymium.world/articles/the-2027-scale-up-for-army-next-gen-c2-630625.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/the-2027-scale-up-for-army-next-gen-c2-630625.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:00:00 +0000</pubDate>
+      <title>SOCOM and Marines Field Low-Cost Bandit Interceptor to Hunt Shahed Drones</title>
+      <link>https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html</guid>
+      <pubDate>Wed, 30 Dec 2026 19:36:07 +0000</pubDate>
       <dc:creator>Amarjeet Singh</dc:creator>
       <!-- Description: executive summary or first key takeaway only (no full HTML body).
            This keeps the RSS file small and avoids duplicate-content issues with Google. -->
       <description><![CDATA[
-        After experimental division trials in 2026, the US Army is scaling its Next Generation Command and Control (NGC2) architecture to corps-level operations in the Pacific by 2027.
+        The Pentagon is aggressively tackling the counter-drone cost curve. SOCOM and the U.S. Marine Corps are deploying Neros&#39; low-cost Bandit kinetic interceptor to neutralize Shahed-style strike drones in Ukraine and forward bases.
         
         [SPLIT]
-        ⚡ Lockheed Martin holds an OTA worth up to $90 million to serve as deployment manager overseeing the scaling of the full NGC2 stack.
+        ⚡ Capable of reaching 300 km/h with a 15-kilometer engagement range, Bandit is specifically optimized to destroy Group 3 aerial targets including Shahed-136 drones.
         [SPLIT]
-        ⚡ The initiative heavily prioritizes &#39;C2 Now,&#39; divesting legacy hardware in favor of commercial off-the-shelf tech and modern software layers.
+        ⚡ The U.S. Marine Corps Counter Drone Team is integrating Bandit across both fixed-site base defenses and dismounted mobile maneuver forces.
         [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/the-2027-scale-up-for-army-next-gen-c2-630625.html
+        🔗 Read full report → https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html
       ]]></description>
       
-      <category>Next Generation C2</category>
+      <category>Counter-UAS</category>
       
-      <category>US Army Modernization</category>
+      <category>Neros Bandit</category>
       
-      <category>I Corps Pacific</category>
+      <category>US Marine Corps</category>
       
-      <category>Lockheed Martin OTA</category>
+      <category>SOCOM</category>
       
-      <category>Defense Tech 2027</category>
+      <category>Autonomous Interceptors</category>
+      
+      <category>Drone Warfare</category>
       
       
-      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/9902227-scaled-e1788895571601-1024x577.jpg" />
+      <enclosure url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" length="0" type="image/jpeg" />
+      <media:content url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" />
       
     </item>
     
     <item>
-      <title>ASTRA MK-2 Nears Final Trials In March 2027 As India Targets 250-Km Air-To-Air Missile Capability</title>
-      <link>https://neodymium.world/articles/astra-mk-2-nears-final-trials-in-march-2027-as-india-targets-250-km-air-to-air-m-578297.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/astra-mk-2-nears-final-trials-in-march-2027-as-india-targets-250-km-air-to-air-m-578297.html</guid>
-      <pubDate>Tue, 29 Dec 2026 15:30:00 +0000</pubDate>
+      <title>Pentagon Pursues X-Ray Drone Swarms to Detect WMDs at Range</title>
+      <link>https://neodymium.world/articles/pentagon-pursues-x-ray-drone-swarms-to-detect-wmds-at-range-662965.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/pentagon-pursues-x-ray-drone-swarms-to-detect-wmds-at-range-662965.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:32:48 +0000</pubDate>
       <dc:creator>Amarjeet Singh</dc:creator>
       <!-- Description: executive summary or first key takeaway only (no full HTML body).
            This keeps the RSS file small and avoids duplicate-content issues with Google. -->
       <description><![CDATA[
-        With final trials slated for March 2027, India&#39;s indigenous ASTRA MK-2 is set to redefine aerial deterrence across contested borders with a 250-km strike envelope.
+        Manual robots and ground teams are too vulnerable for close-range WMD inspection. Now, the Pentagon wants swarms of perching X-ray drones to peer inside nuclear warheads from five kilometers away.
         
         [SPLIT]
-        ⚡ Final development trials are scheduled for March 2027 ahead of formal Indian Air Force induction.
+        ⚡ Current ground-based EOD robots and fixed X-ray scanners expose operators to unacceptable radiation and blast radii when handling suspected WMDs.
         [SPLIT]
-        ⚡ The propulsion system utilizes advanced dual-pulse rocket motor technology for high-energy terminal phases.
+        ⚡ Phase I and Phase II development will focus on miniaturized high-voltage generators, radiation shielding, and multi-view imaging algorithms.
         [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/astra-mk-2-nears-final-trials-in-march-2027-as-india-targets-250-km-air-to-air-m-578297.html
+        🔗 Read full report → https://neodymium.world/articles/pentagon-pursues-x-ray-drone-swarms-to-detect-wmds-at-range-662965.html
       ]]></description>
       
-      <category>ASTRA MK-2</category>
+      <category>DTRA</category>
       
-      <category>DRDO</category>
+      <category>X-ray Drones</category>
       
-      <category>BVRAAM</category>
+      <category>WMD Detection</category>
       
-      <category>Indian Air Force</category>
+      <category>Pentagon SBIR</category>
       
-      <category>Atmanirbhar Bharat</category>
+      <category>Explosive Ordnance Disposal</category>
       
       
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuFRFlnvfmyXJlpRlPa0pzY2vvBDktjkkH9632OdYcUhiqVN32qQSXG2r8GYJg3qCCVCTVwQwkzVZ6LR_BClM1pTn6oSc0ZNubOCQ38VZp9ozAawxnhBj-rJ_OTyo5cgjBNS6Ba1qEyUWrpxV2rCeEOm9dEHi_q_L9cP4l5CokCoH2K5OfiTu2i2gyYPA/s72-c/ASTRA_MK-3_Gandiva.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuFRFlnvfmyXJlpRlPa0pzY2vvBDktjkkH9632OdYcUhiqVN32qQSXG2r8GYJg3qCCVCTVwQwkzVZ6LR_BClM1pTn6oSc0ZNubOCQ38VZp9ozAawxnhBj-rJ_OTyo5cgjBNS6Ba1qEyUWrpxV2rCeEOm9dEHi_q_L9cP4l5CokCoH2K5OfiTu2i2gyYPA/s72-c/ASTRA_MK-3_Gandiva.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuFRFlnvfmyXJlpRlPa0pzY2vvBDktjkkH9632OdYcUhiqVN32qQSXG2r8GYJg3qCCVCTVwQwkzVZ6LR_BClM1pTn6oSc0ZNubOCQ38VZp9ozAawxnhBj-rJ_OTyo5cgjBNS6Ba1qEyUWrpxV2rCeEOm9dEHi_q_L9cP4l5CokCoH2K5OfiTu2i2gyYPA/s72-c/ASTRA_MK-3_Gandiva.jpg" />
+      <enclosure url="https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg" />
       
     </item>
     

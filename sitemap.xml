@@ -68,6 +68,54 @@
     <!-- Article pages with Google News sitemap extension -->
     
     <url>
+        <loc>https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html</loc>
+        <lastmod>Wed, 30 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png</image:loc>
+            <image:title>SOCOM and Marines Field Low-Cost Bandit Interceptor to Hunt Shahed Drones</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Wed, 30 Dec 2026 19:36:07 +0000</news:publication_date>
+            <news:title>SOCOM and Marines Field Low-Cost Bandit Interceptor to Hunt Shahed Drones</news:title>
+            
+            <news:keywords>Counter-UAS, Neros Bandit, US Marine Corps, SOCOM, Autonomous Interceptors, Drone Warfare</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
+        <loc>https://neodymium.world/articles/pentagon-pursues-x-ray-drone-swarms-to-detect-wmds-at-range-662965.html</loc>
+        <lastmod>Tue, 29 De</lastmod>
+        <changefreq>never</changefreq>
+        <priority>0.8</priority>
+        
+        <image:image>
+            <image:loc>https://one.sightlinemg.com/wp-content/uploads/2026/12/260520-X-VF463-1002.jpg</image:loc>
+            <image:title>Pentagon Pursues X-Ray Drone Swarms to Detect WMDs at Range</image:title>
+        </image:image>
+        
+        <news:news>
+            <news:publication>
+                <news:name>Neodymium</news:name>
+                <news:language>en</news:language>
+            </news:publication>
+            <news:publication_date>Tue, 29 Dec 2026 20:32:48 +0000</news:publication_date>
+            <news:title>Pentagon Pursues X-Ray Drone Swarms to Detect WMDs at Range</news:title>
+            
+            <news:keywords>DTRA, X-ray Drones, WMD Detection, Pentagon SBIR, Explosive Ordnance Disposal</news:keywords>
+            
+        </news:news>
+    </url>
+    
+    <url>
         <loc>https://neodymium.world/articles/the-2027-scale-up-for-army-next-gen-c2-630625.html</loc>
         <lastmod>Tue, 29 De</lastmod>
         <changefreq>never</changefreq>
