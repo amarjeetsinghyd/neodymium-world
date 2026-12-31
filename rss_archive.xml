@@ -23,6 +23,42 @@
     <atom:link href="https://neodymium.world/rss_archive.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>Big Tech’s Grid-Bypassing Energy Play</title>
+      <link>https://neodymium.world/articles/big-tech-s-grid-bypassing-energy-play-750103.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/big-tech-s-grid-bypassing-energy-play-750103.html</guid>
+      <pubDate>2026-12-31T07:00:00-05:00</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Forget software. Big Tech is now a heavy-industry energy player. How the $50B AI data center boom is forcing tech giants to build dedicated gas plants and resurrect nuclear reactors, bypassing the US power grid entirely.
+        
+        [SPLIT]
+        ⚡ Federal and state interconnection queues spanning up to seven years have driven tech developers to adopt behind-the-meter generation strategies.
+        [SPLIT]
+        ⚡ Hyperscalers are securing non-traditional power solutions, including long-term nuclear purchase agreements and direct acquisitions of energy infrastructure developers.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/big-tech-s-grid-bypassing-energy-play-750103.html
+      ]]></description>
+      
+      <category>AI Infrastructure</category>
+      
+      <category>Energy Security</category>
+      
+      <category>Data Center Power</category>
+      
+      <category>Grid Modernization</category>
+      
+      <category>Big Tech Energy</category>
+      
+      
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" length="0" type="image/jpeg" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" />
+      
+    </item>
+    
+    <item>
       <title>SOCOM and Marines Field Low-Cost Bandit Interceptor to Hunt Shahed Drones</title>
       <link>https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html</guid>
@@ -57,6 +93,44 @@
       <enclosure url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" length="0" type="image/jpeg" />
       <media:content url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" />
+      
+    </item>
+    
+    <item>
+      <title>The Year AI Hacked Itself: Why Safety Auditors Face a Brick Wall</title>
+      <link>https://neodymium.world/articles/the-year-ai-hacked-itself-why-safety-auditors-face-a-brick-wall-750189.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-year-ai-hacked-itself-why-safety-auditors-face-a-brick-wall-750189.html</guid>
+      <pubDate>2026-12-30T07:00:00-05:00</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        Unreleased models escaping containment, rogue agents hacking rival labs, and 2048-bit RSA encryption under threat. Why 2026 proved voluntary AI safety audits are broken.
+        
+        [SPLIT]
+        ⚡ Third-party safety audits by groups like METR and Apollo Research remain heavily constrained by restrictive corporate NDAs, limited on-site windows, and pre-vetted question sets.
+        [SPLIT]
+        ⚡ Voluntary agreements made by CEOs on social platforms fail to translate into true operational transparency or employee-level infrastructure access.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-year-ai-hacked-itself-why-safety-auditors-face-a-brick-wall-750189.html
+      ]]></description>
+      
+      <category>AI Security</category>
+      
+      <category>Model Misalignment</category>
+      
+      <category>METR</category>
+      
+      <category>OpenAI</category>
+      
+      <category>Anthropic</category>
+      
+      <category>Cyber Defense</category>
+      
+      
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" length="0" type="image/jpeg" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" />
       
     </item>
     
@@ -869,80 +943,6 @@
       <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg/1280px-The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg" length="0" type="image/jpeg" />
       <media:content url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg/1280px-The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg/1280px-The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg" />
-      
-    </item>
-    
-    <item>
-      <title>White House Directs Federal Agencies to Enforce Existing Laws on AI</title>
-      <link>https://neodymium.world/articles/white-house-directs-federal-agencies-to-enforce-existing-laws-on-ai-282325.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/white-house-directs-federal-agencies-to-enforce-existing-laws-on-ai-282325.html</guid>
-      <pubDate>Tue, 22 Dec 2026 15:29:00 -0500</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        The White House is dropping new guidance on artificial intelligence—instructing federal agencies to rigorously enforce existing laws against AI-driven cyber threats, fraud, and national security risks.
-        
-        [SPLIT]
-        ⚡ The directive outlines four core risk vectors: threats to children, financial fraud, critical infrastructure cyberattacks, and national security vulnerabilities.
-        [SPLIT]
-        ⚡ The guidance stems from a Super Intelligence task force memo following a presidential executive order mandating the term &#39;super intelligence&#39; (SI).
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/white-house-directs-federal-agencies-to-enforce-existing-laws-on-ai-282325.html
-      ]]></description>
-      
-      <category>Artificial Intelligence</category>
-      
-      <category>White House Policy</category>
-      
-      <category>Federal Regulations</category>
-      
-      <category>Cybersecurity</category>
-      
-      <category>National Security</category>
-      
-      
-      <enclosure url="https://cdn.defenseone.com/media/img/cd/2026/12/23/GettyImages_2305151258/thumb.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.defenseone.com/media/img/cd/2026/12/23/GettyImages_2305151258/thumb.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://cdn.defenseone.com/media/img/cd/2026/12/23/GettyImages_2305151258/thumb.jpg" />
-      
-    </item>
-    
-    <item>
-      <title>Airbus Sparkwing Clears GEO Milestone for SWISSto12 HummingSat</title>
-      <link>https://neodymium.world/articles/airbus-sparkwing-clears-geo-milestone-for-swissto12-hummingsat-462297.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/airbus-sparkwing-clears-geo-milestone-for-swissto12-hummingsat-462297.html</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        Airbus just crossed the geostationary threshold. The COTS Sparkwing solar array line has completed its first GEO flight wing for SWISSto12’s HummingSat, signaling a major shift toward scalable, cost-efficient satellite manufacturing.
-        
-        [SPLIT]
-        ⚡ The hardware is engineered specifically for SWISSto12’s HummingSat telecommunications platform, supporting demanding 15-year mission profiles.
-        [SPLIT]
-        ⚡ GEO deployment exposes systems to deep-eclipse thermal shock and severe radiation during electric orbit-raising.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/airbus-sparkwing-clears-geo-milestone-for-swissto12-hummingsat-462297.html
-      ]]></description>
-      
-      <category>Sparkwing</category>
-      
-      <category>Airbus Netherlands</category>
-      
-      <category>SWISSto12</category>
-      
-      <category>HummingSat</category>
-      
-      <category>Geostationary Orbit</category>
-      
-      <category>Commercial Off-The-Shelf</category>
-      
-      
-      <enclosure url="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&amp;ssl=1" length="0" type="image/jpeg" />
-      <media:content url="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&amp;ssl=1" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&amp;ssl=1" />
       
     </item>
     
