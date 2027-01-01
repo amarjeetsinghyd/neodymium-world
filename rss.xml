@@ -23,6 +23,42 @@
     <atom:link href="https://neodymium.world/rss.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>The Space Force Honeymoon Ends: A 2027 Reckoning on Capitol Hill</title>
+      <link>https://neodymium.world/articles/the-space-force-honeymoon-ends-a-2027-reckoning-on-capitol-hill-805756.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-space-force-honeymoon-ends-a-2027-reckoning-on-capitol-hill-805756.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        The US Space Force’s budget honeymoon is officially over. Facing congressional knife-fights, scrutiny over SpaceX contracts, and a booming Chinese and Russian space arms race, 2027 is shaping up to be a brutal year for the world&#39;s youngest military branch.
+        
+        [SPLIT]
+        ⚡ Bipartisan pushback is mounting against sole-source contracts, specifically targeting major SpaceX awards including a $2.29 billion data network and a $4.16 billion tracking constellation.
+        [SPLIT]
+        ⚡ Western intelligence confirms Beijing and Moscow are rapidly expanding counterspace capabilities, highlighted by China&#39;s recent space-based interceptor test and Russia&#39;s orbital stalker satellites.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-space-force-honeymoon-ends-a-2027-reckoning-on-capitol-hill-805756.html
+      ]]></description>
+      
+      <category>US Space Force</category>
+      
+      <category>Space-Based Interceptors</category>
+      
+      <category>Defense Appropriations FY27</category>
+      
+      <category>SpaceX Starshield</category>
+      
+      <category>Counterspace Weapons</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598-1024x578.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598-1024x578.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598-1024x578.jpg" />
+      
+    </item>
+    
+    <item>
       <title>Big Tech’s Grid-Bypassing Energy Play</title>
       <link>https://neodymium.world/articles/big-tech-s-grid-bypassing-energy-play-750103.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/big-tech-s-grid-bypassing-energy-play-750103.html</guid>
@@ -55,44 +91,6 @@
       <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" length="0" type="image/jpeg" />
       <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" />
-      
-    </item>
-    
-    <item>
-      <title>SOCOM and Marines Field Low-Cost Bandit Interceptor to Hunt Shahed Drones</title>
-      <link>https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html</guid>
-      <pubDate>Wed, 30 Dec 2026 19:36:07 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        The Pentagon is aggressively tackling the counter-drone cost curve. SOCOM and the U.S. Marine Corps are deploying Neros&#39; low-cost Bandit kinetic interceptor to neutralize Shahed-style strike drones in Ukraine and forward bases.
-        
-        [SPLIT]
-        ⚡ Capable of reaching 300 km/h with a 15-kilometer engagement range, Bandit is specifically optimized to destroy Group 3 aerial targets including Shahed-136 drones.
-        [SPLIT]
-        ⚡ The U.S. Marine Corps Counter Drone Team is integrating Bandit across both fixed-site base defenses and dismounted mobile maneuver forces.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/socom-and-marines-field-low-cost-bandit-interceptor-to-hunt-shahed-drones-662949.html
-      ]]></description>
-      
-      <category>Counter-UAS</category>
-      
-      <category>Neros Bandit</category>
-      
-      <category>US Marine Corps</category>
-      
-      <category>SOCOM</category>
-      
-      <category>Autonomous Interceptors</category>
-      
-      <category>Drone Warfare</category>
-      
-      
-      <enclosure url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" length="0" type="image/jpeg" />
-      <media:content url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://one.sightlinemg.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-2.27.40-PM.png" />
       
     </item>
     

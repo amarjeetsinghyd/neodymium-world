@@ -23,6 +23,42 @@
     <atom:link href="https://neodymium.world/rss_archive.xml" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>The Space Force Honeymoon Ends: A 2027 Reckoning on Capitol Hill</title>
+      <link>https://neodymium.world/articles/the-space-force-honeymoon-ends-a-2027-reckoning-on-capitol-hill-805756.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/the-space-force-honeymoon-ends-a-2027-reckoning-on-capitol-hill-805756.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        The US Space Force’s budget honeymoon is officially over. Facing congressional knife-fights, scrutiny over SpaceX contracts, and a booming Chinese and Russian space arms race, 2027 is shaping up to be a brutal year for the world&#39;s youngest military branch.
+        
+        [SPLIT]
+        ⚡ Bipartisan pushback is mounting against sole-source contracts, specifically targeting major SpaceX awards including a $2.29 billion data network and a $4.16 billion tracking constellation.
+        [SPLIT]
+        ⚡ Western intelligence confirms Beijing and Moscow are rapidly expanding counterspace capabilities, highlighted by China&#39;s recent space-based interceptor test and Russia&#39;s orbital stalker satellites.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/the-space-force-honeymoon-ends-a-2027-reckoning-on-capitol-hill-805756.html
+      ]]></description>
+      
+      <category>US Space Force</category>
+      
+      <category>Space-Based Interceptors</category>
+      
+      <category>Defense Appropriations FY27</category>
+      
+      <category>SpaceX Starshield</category>
+      
+      <category>Counterspace Weapons</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598-1024x578.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598-1024x578.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2021/11/211112_space_force_flag_GettyImages-1213155435-scaled-e1698345735598-1024x578.jpg" />
+      
+    </item>
+    
+    <item>
       <title>Big Tech’s Grid-Bypassing Energy Play</title>
       <link>https://neodymium.world/articles/big-tech-s-grid-bypassing-energy-play-750103.html</link>
       <guid isPermaLink="true">https://neodymium.world/articles/big-tech-s-grid-bypassing-energy-play-750103.html</guid>
@@ -55,6 +91,42 @@
       <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" length="0" type="image/jpeg" />
       <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" />
+      
+    </item>
+    
+    <item>
+      <title>Trump’s New Space Security Strategy Puts Military Muscle Behind Commercial Cosmos</title>
+      <link>https://neodymium.world/articles/trump-s-new-space-security-strategy-puts-military-muscle-behind-commercial-cosmo-805771.html</link>
+      <guid isPermaLink="true">https://neodymium.world/articles/trump-s-new-space-security-strategy-puts-military-muscle-behind-commercial-cosmo-805771.html</guid>
+      <pubDate>Wed, 30 Dec 2026 20:19:19 +0000</pubDate>
+      <dc:creator>Amarjeet Singh</dc:creator>
+      <!-- Description: executive summary or first key takeaway only (no full HTML body).
+           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
+      <description><![CDATA[
+        The White House just released a sweeping National Space Security Strategy that treats cislunar space and off-world commerce as vital US interests requiring military protection. Read Alexander Sterling&#39;s deep-dive analysis.
+        
+        [SPLIT]
+        ⚡ The doctrine tasks the Department of Defense with developing an AI-enabled C5ISRT architecture and expanding in-space mobility, logistics, and maneuver capabilities.
+        [SPLIT]
+        ⚡ Institutional experts highlight that the policy shifts space from a mere terrestrial enabler to an independent operational theater requiring active defense.
+        [SPLIT]
+        🔗 Read full report → https://neodymium.world/articles/trump-s-new-space-security-strategy-puts-military-muscle-behind-commercial-cosmo-805771.html
+      ]]></description>
+      
+      <category>National Space Security Strategy</category>
+      
+      <category>Space Force</category>
+      
+      <category>Cislunar Operations</category>
+      
+      <category>Commercial Space Defense</category>
+      
+      <category>Space Superiority</category>
+      
+      
+      <enclosure url="https://breakingdefense.com/wp-content/uploads/sites/13/2012/02/138507594.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://breakingdefense.com/wp-content/uploads/sites/13/2012/02/138507594.jpg" medium="image" width="1200" height="630" />
+      <media:thumbnail url="https://breakingdefense.com/wp-content/uploads/sites/13/2012/02/138507594.jpg" />
       
     </item>
     
@@ -869,80 +941,6 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghb0GMdpMeXHK0bntScqnK20kd3WcWP95XTGrCug7aMqYzPQsD0_NsnpZDVHpLW_lvT3-oM1Ks3kSGyDaN6YcX_yk9OgULiRjTh8xKmtUvJXPBj9JbtR07jSatV3e52xbEURkptXWKcG6tRau98HIVCEw3tGwJYRLhIethp5VZYP1SONVI3UGhIgOoEEQ/s72-c/Rafale_Fighter_With_Missiles.jpg" length="0" type="image/jpeg" />
       <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghb0GMdpMeXHK0bntScqnK20kd3WcWP95XTGrCug7aMqYzPQsD0_NsnpZDVHpLW_lvT3-oM1Ks3kSGyDaN6YcX_yk9OgULiRjTh8xKmtUvJXPBj9JbtR07jSatV3e52xbEURkptXWKcG6tRau98HIVCEw3tGwJYRLhIethp5VZYP1SONVI3UGhIgOoEEQ/s72-c/Rafale_Fighter_With_Missiles.jpg" medium="image" width="1200" height="630" />
       <media:thumbnail url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghb0GMdpMeXHK0bntScqnK20kd3WcWP95XTGrCug7aMqYzPQsD0_NsnpZDVHpLW_lvT3-oM1Ks3kSGyDaN6YcX_yk9OgULiRjTh8xKmtUvJXPBj9JbtR07jSatV3e52xbEURkptXWKcG6tRau98HIVCEw3tGwJYRLhIethp5VZYP1SONVI3UGhIgOoEEQ/s72-c/Rafale_Fighter_With_Missiles.jpg" />
-      
-    </item>
-    
-    <item>
-      <title>Turin Startup Opens €20M Factory to Scale European Satellite Manufacturing</title>
-      <link>https://neodymium.world/articles/turin-startup-opens-20m-factory-to-scale-european-satellite-manufacturing-462283.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/turin-startup-opens-20m-factory-to-scale-european-satellite-manufacturing-462283.html</guid>
-      <pubDate>Tue, 22 Dec 2026 17:24:28 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        Can an Italian startup revolutionize how Europe builds satellites? Space Industries has opened a €20M, 8,000-sq-m factory designed to turn out up to 140 spacecraft a year.
-        
-        [SPLIT]
-        ⚡ The factory is engineered to produce up to 140 satellites per year, focusing on spacecraft weighing up to 600 kilograms.
-        [SPLIT]
-        ⚡ Funding and plant architecture were provided by Italian power plant builder Comat S.p.A., integrating cross-industry expertise from automotive and aviation sectors.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/turin-startup-opens-20m-factory-to-scale-european-satellite-manufacturing-462283.html
-      ]]></description>
-      
-      <category>Space Industries</category>
-      
-      <category>Satellite Manufacturing</category>
-      
-      <category>Stellar HUB</category>
-      
-      <category>European Space Base</category>
-      
-      <category>Comat SpA</category>
-      
-      
-      <enclosure url="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&amp;ssl=1" length="0" type="image/jpeg" />
-      <media:content url="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&amp;ssl=1" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&amp;ssl=1" />
-      
-    </item>
-    
-    <item>
-      <title>Kyiv’s Ballistic Breakthrough: The Strategic Stakes of Ukraine’s FP-7 Strike</title>
-      <link>https://neodymium.world/articles/kyiv-s-ballistic-breakthrough-the-strategic-stakes-of-ukraine-s-fp-7-strike-055319.html</link>
-      <guid isPermaLink="true">https://neodymium.world/articles/kyiv-s-ballistic-breakthrough-the-strategic-stakes-of-ukraine-s-fp-7-strike-055319.html</guid>
-      <pubDate>Tue, 22 Dec 2026 16:05:25 +0000</pubDate>
-      <dc:creator>Amarjeet Singh</dc:creator>
-      <!-- Description: executive summary or first key takeaway only (no full HTML body).
-           This keeps the RSS file small and avoids duplicate-content issues with Google. -->
-      <description><![CDATA[
-        Ukraine’s successful operational strike with the home-grown FP-7 short-range ballistic missile marks a major shift toward sovereign deep-strike capabilities. What does Kyiv&#39;s repurposed missile tech mean for global standoff deterrence?
-        
-        [SPLIT]
-        ⚡ Engineered by private firm Fire Point, the FP-7 repurposes Soviet-era 48N6 surface-to-air interceptors, integrating modernized guidance and flight-control systems.
-        [SPLIT]
-        ⚡ The 250 km-range system provides Kyiv an unconstrained alternative to Western-supplied precision weapons like the US MGM-140 ATACMS.
-        [SPLIT]
-        🔗 Read full report → https://neodymium.world/articles/kyiv-s-ballistic-breakthrough-the-strategic-stakes-of-ukraine-s-fp-7-strike-055319.html
-      ]]></description>
-      
-      <category>FP-7 Missile</category>
-      
-      <category>Ukrainian Defense Industry</category>
-      
-      <category>Ballistic Missiles</category>
-      
-      <category>Standoff Deterrence</category>
-      
-      <category>Fire Point</category>
-      
-      <category>Defense Autonomy</category>
-      
-      
-      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg/1280px-The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg/1280px-The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg" medium="image" width="1200" height="630" />
-      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg/1280px-The_Brahmos_Missile_system_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade_in_New_Delhi_on_January_23%2C2006.jpg" />
       
     </item>
     
